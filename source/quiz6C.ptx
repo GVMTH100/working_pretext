@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz6c" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quiz 6</title>
+  <page>
+  <objectives>
+    <ul>
+        
+        <li>    <p>
+                    <alert>LE #3:</alert> Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept,
+evaluate <m>f(a)</m>, find <m>x</m> given <m>f(a)</m> and make the equation of the line.  
+                </p></li>
+               
+    </ul>
+  </objectives>
+
+<exercise>
+    <introduction>
+        <p>
+            <alert>LE #5</alert> Solve the following equations for <m>x</m>.
+        </p>
+    </introduction>
+    <task workspace="0.75in">
+        <statement>
+            <p>
+                <m>4x-9=6x+17</m>
+            </p>
+        </statement>
+        <solution>
+            <p>
+                <md>4x-9=6x+17</md>
+                <md>4x-9-6x=6x+17-6x</md>
+                <md>-2x-9=17</md>
+                <md>-2x-9+9=17+9</md>
+                <md>-2x=26</md>
+                <md>\frac{-2x}{-2}=\frac{26}{-2}</md>
+                <md>x=-13</md>
+            </p>
+        </solution>
+    </task>
+    <task workspace="0.75in">
+        <statement>
+            <p>
+                <m>3(2x-4)+1=5x+12</m>
+            </p>
+        </statement>
+        <solution>
+            <p>
+                <md>3(2x-4)+1=5x-12</md>
+                <md>6x-12+1=5x-12</md>
+                <md>6x-11=5x-12</md>
+                <md>6x-11-5x=5x-12-5x</md>
+                <md>x-11=-12</md>
+                <md>x-11+11=-12+11</md>
+                <md>x=-1</md>
+            </p>
+        </solution>
+    </task>
+</exercise>
+</page>
+<page>
+  <exercise workspace="0.5in">
+    <statement>
+        <p>
+       <alert>LE#1:</alert> Consider the relationship displayed in the table below.  Determine the slope of this relationship and describe what it represents in context of the two variables.  (Be sure your answer contains units).
+        </p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <row>
+                <cell>Number of Styrofoam cups in a stack</cell>
+                <cell>Height of the stack (in centimeters)</cell>
+            </row>
+            <row>
+                <cell>6</cell>
+                <cell>15</cell>
+            </row>
+            <row>
+                <cell>12</cell>
+                <cell>23</cell>
+            </row>
+            <row>
+                <cell>18</cell>
+                <cell>31</cell>
+            </row>
+            <row>
+                <cell>24</cell>
+                <cell>39</cell>
+            </row>
+            <row>
+                <cell>30</cell>
+                <cell>47</cell>
+            </row>
+        </tabular>
+        
+    </statement>
+    <solution>
+        <p>
+            The slope is found by taking the ratio of the change in the dependent
+                                    variable to the change in the independent variable.
+            <md>
+                m=\frac{23-15}{12-6}=\frac{8}{6}\approx 1.333
+            </md>
+            The slope tells us that the height increases by approximately 1.333 centimeters for
+            each additional cup that is added to the stack.
+                      </p>
+        
+    </solution>
+  </exercise>
+
+  <exercise workspace="0.5in">
+        <p><alert>LE#1:</alert> 
+            Consider the relationship displayed in
+             the graph below.  Determine the slope of 
+             this relationship and describe what it 
+             represents in context of the two 
+             variables.  (Be sure your answer 
+             contains units). 
+        </p>
+        <image source="quiz5A.png" width="40%">
+            <shortdescription>Linear equation passing through the points (0,30000) and (20,0). </shortdescription>
+        </image>
+        <solution>
+            <p>
+                The slope is <m>m=\frac{30000-0}{0-20}=-1500</m>.  The pool is being drained at a rate of 1500 gallons per hour.
+            </p>
+        </solution>
+    </exercise>
+</page>
+<page>
+    <exercise>
+        <introduction>
+            <p>
+                <alert>LE#2:</alert> Determine whether the given relationship is linear.  If the relationship is linear, find an equation to describe the relationship.  
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <sidebyside widths="20% 80%">
+                    
+                <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                    <row>
+                        <cell>x</cell>
+                        <cell>y</cell>
+                    </row>
+                    <row>
+                        <cell>0</cell>
+                        <cell>12</cell>
+                    </row>
+                    <row>
+                        <cell>2</cell>
+                        <cell>8</cell>
+                    </row>
+                    <row>
+                        <cell>4</cell>
+                        <cell>2</cell>
+                    </row>
+                    <row>
+                        <cell>6</cell>
+                        <cell>-6</cell>
+                    </row>
+                    <row>
+                        <cell>8</cell>
+                        <cell>-16</cell>
+                    </row>
+                </tabular >
+                <p>
+                    
+                </p>
+                </sidebyside>
+            </statement>
+            <solution>
+                <p>
+                    The rate of change is not constant therefore this is not linear.
+                </p>
+            </solution>
+        </task>
+        <task>
+            <statement>
+                <sidebyside widths="20% 80%">
+               <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                <row>
+                    <cell>0</cell>
+                    <cell>12</cell>
+                </row>
+                <row>
+                    <cell>2</cell>
+                    <cell>8</cell>
+                </row>
+                <row>
+                    <cell>4</cell>
+                    <cell>4</cell>
+                </row>
+                <row>
+                    <cell>6</cell>
+                    <cell>0</cell>
+                </row>
+                <row>
+                    <cell>8</cell>
+                    <cell>-4</cell>
+                </row>
+               </tabular>
+               <p>
+                
+               </p>
+               </sidebyside>
+            </statement>
+            <solution>
+                <p>
+                    The rate of change is constant, therefore the relationship is linear. The slope is:
+                    <md>
+                        m=\frac{8-12}{2-0}=-2
+                    </md>
+                    The <m>y</m>-intercept is given in the table <m>(0,12)</m>. The equation of the line is:
+                    <md>
+                        y=-2x+12
+                    </md>
+                    
+                </p>
+            </solution>
+        </task>
+        <task>
+            
+            <statement>
+                <sidebyside widths="35% 65%">
+                    
+                                <image source="quiz5B.png" >
+                    <shortdescription>Line through (0,2) and (-3,3)</shortdescription>
+                </image>
+                <p>
+                    
+                </p>
+                </sidebyside>
+            </statement>
+            <solution>
+                <p>
+                    The relationship is linear because the graph is a straight line. We start by choosing two points from the 
+                    graph that appear on the line.  We will use <m>(0,2)</m> and <m>(-3,3)</m>. Now we find the slope:
+                    <md>
+                        m=\frac{3-2}{-3-0}=-\frac{1}{3}
+                    </md>
+                    Since we have the <m>y</m>-intercept of <m>(0,2)</m> we can now write the equation of the line:
+                    <md>
+                        y=-\frac{1}{3}x+2
+                    </md>
+                    
+                </p>
+            </solution>
+        </task>
+        <task>
+            <sidebyside widths="35% 65%">
+                    
+                                <image source="quiz5C.png" >
+                    <shortdescription>An exponential curve</shortdescription>
+                </image>
+                <p>
+                    
+                </p>
+                </sidebyside>
+            <solution>
+                <p>
+                    The graph is not a straight line and therefore not linear. 
+                </p>
+            </solution>
+        </task>
+    
+
+
+    </exercise>
+</page>
+<page>
+    <exercise>
+        <introduction>
+            <p>
+               <alert>LE #3</alert> The graph of a linear function is given below.  Use this information to answer the following questions.
+            </p>
+            <image source="quiz5D.png" width="40%">
+                <shortdescription>A line through (-3,-4) and (2,-1)</shortdescription>
+            </image>
+        </introduction>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Determine the equation of the line.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                   We find two points the line passes through <m>(-3,-4)</m> and <m>(2,-1)</m> and use these to find slope.
+                   <md>
+                    m=\frac{-1-(-4)}{2-(-3)}=\frac{3}{5}
+                   </md>
+                   Using the points <m>(-3,-4)</m> we can express our answer in point-slope form as:
+                   <md>
+                    f(x)=\frac{3}{5}(x+3)-4
+                   </md>
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                   Determine the exact value of the <m>x</m>-intercept for this function.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    To find the <m>x</m>-intercept we set <m>f(x)=0</m> and solve for <m>x</m>.
+                    <md>
+                        0=\frac{3}{5}(x+3)-4
+                    </md>
+                    <md>
+                        4=\frac{3}{5}(x+3)
+                    </md>
+                    <md>
+                        \frac{20}{3}=x+3
+                    </md>
+                    <md>
+                        \frac{11}{3}=x
+                    </md>
+                The x-intercept is <m>(\frac{11}{3},0)</m>.
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Determine the exact value of the <m>y</m>-intercept for this function.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    To find the <m>y</m>-intercept we will substitute 0 in for <m>x</m> and evaluate.
+                    <md>
+                        f(0)=\frac{3}{5}(0+3)-4
+                    </md>
+                    <md>
+                        f(0)=-\frac{11}{5}
+                    </md>
+                 The <m>y</m>-intercept is <m>(0,-\frac{11}{5})</m>
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    Evaluate <m>f(3)</m>.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    <md> f(3)=\frac{3}{5}(3+3)-4</md>
+                    <md> f(3)=-\frac{2}{5} </md>
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Find a value of <m>x</m> such that <m>f(x)=-3</m>.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    <md>
+                        -3= \frac{3}{5}(x+3)-4
+                    </md>
+                    <md> 1=\frac{3}{5}(x+3) </md>
+                    <md> \frac{5}{3}=x+3</md>
+                    <md>-\frac{4}{3}=x</md>
+                </p>
+            </solution>
+        </task>
+    </exercise>
+
+</page>
+<page>
+
+    <exercise>
+        <introduction>
+            <p>
+                <alert>LE #4</alert> The average family's premium for employer provided insurance in Michigan jumped from $6,817 in 2000 to $12,034 in 2009.  (Source: GR Press, September 18, 2009).  Assume that the growth is linear.
+            </p>
+        </introduction>
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Determine the equation of a linear function that relates the average family's premium for employer provided insurance in Michigan to the number of years since 2000.   
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    We are essentially given two ordered pairs in the introduction to the problem, <m>(0,6817)</m> and <m>(9,12034)</m>. Note we adjusted the input values to be years since 2000 instead of the year itself.
+                    We now use those points to find the equation of the line.
+                    <md> m=\frac{12034-6817}{9-0}=579.667 </md>
+                    Because we know the vertical intercept <m>(0,6817)</m> we can write the line in slope-intercept form:
+                    <md>P(t)=579.667t+6817</md>
+                </p>
+            </solution>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                Based on your model, what do you predict the average family's premium for employer provided insurance in Michigan will be in 2015?  
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    For the year 2015, we have an input of 15 (2015-2000), which we substitute into our equation.
+                    <md>P(15)=579.667(15)+6817</md>
+                    <md>P(15)=15512</md>
+                    We would expect the average premium in 2015 to be $15,512.
+                </p>
+            </solution>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Based on your model, when will the average family's premium for employer provided insurance in Michigan be $20,000?
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    We have an output of 20000, which we substitute into the equation.
+                    <md>20000=579.667t+6817</md>
+                    <md>13183=579.667t</md>
+                    <md>22.74=t</md>
+                    We would expect premiums to reach $20,000 in 2022.
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                   What does the slope of your equation tell you about the problem situation? 
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    The slope tells us that the average premium is increasing by 579.67 dollars per year.
+                </p>
+            </solution>
+        </task>
+        
+    </exercise>
+
+    </page>
+</worksheet>

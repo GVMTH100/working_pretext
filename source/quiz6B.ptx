@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz6b" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quiz 6</title>
+  
+  <objectives>
+    <ul>
+        <li>
+            <p>
+               <alert>LE #2:</alert> I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation
+or application. I can translate between different representations.  
+            </p>
+        </li>
+    </ul>
+  </objectives>
+
+
+    <exercise>
+        <introduction>
+            <p>
+                <alert></alert> Determine whether the given relationships are linear.  If a relationship is linear, find an equation to describe the relationship.  
+            </p>
+        </introduction>
+        <task workspace="1in">
+            <statement>
+                <sidebyside widths="20% 20%">
+                    
+                <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                    <row>
+                        <cell>x</cell>
+                        <cell>y</cell>
+                    </row>
+                    <row>
+                        <cell>0</cell>
+                        <cell>14</cell>
+                    </row>
+                    <row>
+                        <cell>2</cell>
+                        <cell>8</cell>
+                    </row>
+                    <row>
+                        <cell>4</cell>
+                        <cell>2</cell>
+                    </row>
+                    <row>
+                        <cell>6</cell>
+                        <cell>-4</cell>
+                    </row>
+                    <row>
+                        <cell>8</cell>
+                        <cell>-10</cell>
+                    </row>
+                </tabular >
+               
+                <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                 <row>
+                        <cell>x</cell>
+                        <cell>y</cell>
+                    </row>
+                    <row>
+                    <cell>0</cell>
+                    <cell>5</cell>
+                </row>
+                <row>
+                    <cell>3</cell>
+                    <cell>10</cell>
+                </row>
+                <row>
+                    <cell>6</cell>
+                    <cell>20</cell>
+                </row>
+                <row>
+                    <cell>9</cell>
+                    <cell>40</cell>
+                </row>
+                <row>
+                    <cell>12</cell>
+                    <cell>80</cell>
+                </row>
+               </tabular>
+                </sidebyside>
+            </statement>
+            <solution>
+                <p>
+                    For the table on the left:
+                </p><p>
+               The rate of change is constant, therefore the relationship is linear. The slope is:
+                    <md>
+                        m=\frac{8-14}{2-0}=-3
+                    </md>
+                    The <m>y</m>-intercept is given in the table <m>(0,14)</m>. The equation of the line is:
+                    <md>
+                        y=-3x+14
+                    </md>
+                </p><p>
+                   For the table on the right:
+                </p>
+                <p>
+                   The rate of change is not constant therefore this is not linear.
+                </p>
+            </solution>
+        </task>
+        
+            
+        <task>
+            
+            <statement>
+                <sidebyside widths="35% 35%">
+                    
+                                <image source="quiz6B.png" >
+                    <shortdescription>Graph of a parabola</shortdescription>
+                </image>
+                <image source="quiz6C.png" >
+                    <shortdescription>Line through (1,5) and (5,2)</shortdescription>
+                </image>
+                </sidebyside>
+            </statement>
+            <solution>
+                <p>
+                    Graph on the left:
+                </p>
+                <p>
+                    
+                    The graph is not a straight line and therefore not linear. 
+                
+                </p>
+                <p>
+                    Graph on the right:
+                </p>
+                <p>
+                    The relationship is linear because the graph is a straight line. We start by choosing two points from the 
+                    graph that appear on the line.  We will use <m>(1,5)</m> and <m>(5,2)</m>. Now we find the slope:
+                    <md>
+                        m=\frac{2-5}{5-1}=-\frac{3}{4}
+                    </md>
+                    Using the point <m>(1,5)</m> we can now write the equation of the line:
+                    <md>
+                        y=-\frac{3}{4}(x-1)+5
+                    </md>
+                    
+                </p>
+            </solution>
+        </task>
+       
+    
+
+
+    </exercise>
+</worksheet>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz6a" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quiz 6</title>
+  
+  <objectives>
+    <ul>
+        <li>
+            <p>
+                <alert>LE #1:</alert> I can interpret the meaning of the slope in a linear relationship. 
+            </p>
+        </li>
+    </ul>
+  </objectives>
+
+
+  <exercise workspace="0.5in">
+    <statement>
+        <p>
+       Consider the relationship displayed in the table below.  Determine the slope of this relationship and describe what it represents in context of the two variables.  (Be sure your answer contains units).
+        </p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+            <row>
+                <cell>Number of hours studied</cell>
+                <cell>Exam score (percent)</cell>
+            </row>
+            <row>
+                <cell>0</cell>
+                <cell>52</cell>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>64</cell>
+            </row>
+            <row>
+                <cell>4</cell>
+                <cell>76</cell>
+            </row>
+            <row>
+                <cell>6</cell>
+                <cell>88</cell>
+            </row>
+            <row>
+                <cell>8</cell>
+                <cell>100</cell>
+            </row>
+        </tabular>
+        
+    </statement>
+    <solution>
+        <p>
+            The slope is found by taking the ratio of the change in the dependent
+                                    variable to the change in the independent variable.
+            <md>
+                m=\frac{64-52}{2-0}=\frac{12}{2}=6
+            </md>
+            The slope tells us that the exam score improves by 6% for each additional hour studied.
+                      </p>
+        
+    </solution>
+  </exercise>
+
+  <exercise workspace="0.5in">
+        <p>
+            Consider the relationship displayed in
+             the graph below.  Determine the slope of 
+             this relationship and describe what it 
+             represents in context of the two 
+             variables.  (Be sure your answer 
+             contains units). 
+        </p>
+        <image source="quiz6A.png" width="40%">
+            <shortdescription>Linear equation passing through the points (0,0) and (10,650). </shortdescription>
+        </image>
+        <solution>
+            <p>
+                The slope is <m>m=\frac{650-0}{10-0}=65</m>.  They are traveling at 65 miles per hour.
+            </p>
+        </solution>
+    </exercise>
+
+</worksheet>

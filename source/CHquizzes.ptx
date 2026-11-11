@@ -12,5 +12,9 @@
   <xi:include href="quiz3.ptx" />
   <xi:include href="MT_full.ptx" />
   <xi:include href="quiz4.ptx" />
- 
+  <xi:include href="quiz5.ptx" />
+  <xi:include href="quiz6A.ptx" />
+   <xi:include href="quiz6B.ptx" />
+  <xi:include href="quiz6C.ptx" />
+
 </chapter>
