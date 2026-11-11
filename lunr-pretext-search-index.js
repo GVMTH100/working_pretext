@@ -2179,6 +2179,213 @@ var ptx_lunr_docs = [
   "body": "   LE5: Solve the following equations for .                                         "
 },
 {
+  "id": "quiz5",
+  "level": "1",
+  "url": "quiz5.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 5",
+  "body": " Quiz 5       LE #1: I can interpret the meaning of the slope in a linear relationship.     LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.     LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.    LE #4: Given a linear word situation, I can make an equation, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning, and determine what inputs make sense.    LE #5: I can solve linear equations symbolically or with a graph.        LE #5 Solve the following equations for .                                             LE#1: Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of Styrofoam cups in a stack  Height of the stack (in centimeters)    6  15    12  23    18  31    24  39    30  47      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the height increases by approximately 1.333 centimeters for each additional cup that is added to the stack.     LE#1: Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,30000) and (20,0).    The slope is . The pool is being drained at a rate of 1500 gallons per hour.         LE#2: Determine whether the given relationship is linear. If the relationship is linear, find an equation to describe the relationship.        x  y    0  12    2  8    4  2    6  -6    8  -16         The rate of change is not constant therefore this is not linear.         0  12    2  8    4  4    6  0    8  -4         The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:         Line through (0,2) and (-3,3)        The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Since we have the -intercept of we can now write the equation of the line:        An exponential curve       The graph is not a straight line and therefore not linear.          LE #3 The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-3,-4) and (2,-1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .                  LE #4 The average family's premium for employer provided insurance in Michigan jumped from $6,817 in 2000 to $12,034 in 2009. (Source: GR Press, September 18, 2009). Assume that the growth is linear.     Determine the equation of a linear function that relates the average family's premium for employer provided insurance in Michigan to the number of years since 2000.    We are essentially given two ordered pairs in the introduction to the problem, and . Note we adjusted the input values to be years since 2000 instead of the year itself. We now use those points to find the equation of the line. Because we know the vertical intercept we can write the line in slope-intercept form:       Based on your model, what do you predict the average family's premium for employer provided insurance in Michigan will be in 2015?    For the year 2015, we have an input of 15 (2015-2000), which we substitute into our equation.  We would expect the average premium in 2015 to be $15,512.      Based on your model, when will the average family's premium for employer provided insurance in Michigan be $20,000?    We have an output of 20000, which we substitute into the equation.   We would expect premiums to reach $20,000 in 2022.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the average premium is increasing by 579.67 dollars per year.      "
+},
+{
+  "id": "quiz5-2-1",
+  "level": "2",
+  "url": "quiz5.html#quiz5-2-1",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "    LE #1: I can interpret the meaning of the slope in a linear relationship.     LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.     LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.    LE #4: Given a linear word situation, I can make an equation, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning, and determine what inputs make sense.    LE #5: I can solve linear equations symbolically or with a graph.    "
+},
+{
+  "id": "quiz5-2-2",
+  "level": "2",
+  "url": "quiz5.html#quiz5-2-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "   LE #5 Solve the following equations for .                                       "
+},
+{
+  "id": "quiz5-3-1",
+  "level": "2",
+  "url": "quiz5.html#quiz5-3-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "   LE#1: Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of Styrofoam cups in a stack  Height of the stack (in centimeters)    6  15    12  23    18  31    24  39    30  47      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the height increases by approximately 1.333 centimeters for each additional cup that is added to the stack.   "
+},
+{
+  "id": "quiz5-3-2",
+  "level": "2",
+  "url": "quiz5.html#quiz5-3-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": " LE#1: Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,30000) and (20,0).    The slope is . The pool is being drained at a rate of 1500 gallons per hour.   "
+},
+{
+  "id": "quiz5-4-1",
+  "level": "2",
+  "url": "quiz5.html#quiz5-4-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "   LE#2: Determine whether the given relationship is linear. If the relationship is linear, find an equation to describe the relationship.        x  y    0  12    2  8    4  2    6  -6    8  -16         The rate of change is not constant therefore this is not linear.         0  12    2  8    4  4    6  0    8  -4         The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:         Line through (0,2) and (-3,3)        The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Since we have the -intercept of we can now write the equation of the line:        An exponential curve       The graph is not a straight line and therefore not linear.    "
+},
+{
+  "id": "quiz5-5-1",
+  "level": "2",
+  "url": "quiz5.html#quiz5-5-1",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "   LE #3 The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-3,-4) and (2,-1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .            "
+},
+{
+  "id": "quiz5-6-1",
+  "level": "2",
+  "url": "quiz5.html#quiz5-6-1",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "   LE #4 The average family's premium for employer provided insurance in Michigan jumped from $6,817 in 2000 to $12,034 in 2009. (Source: GR Press, September 18, 2009). Assume that the growth is linear.     Determine the equation of a linear function that relates the average family's premium for employer provided insurance in Michigan to the number of years since 2000.    We are essentially given two ordered pairs in the introduction to the problem, and . Note we adjusted the input values to be years since 2000 instead of the year itself. We now use those points to find the equation of the line. Because we know the vertical intercept we can write the line in slope-intercept form:       Based on your model, what do you predict the average family's premium for employer provided insurance in Michigan will be in 2015?    For the year 2015, we have an input of 15 (2015-2000), which we substitute into our equation.  We would expect the average premium in 2015 to be $15,512.      Based on your model, when will the average family's premium for employer provided insurance in Michigan be $20,000?    We have an output of 20000, which we substitute into the equation.   We would expect premiums to reach $20,000 in 2022.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the average premium is increasing by 579.67 dollars per year.    "
+},
+{
+  "id": "quiz6a",
+  "level": "1",
+  "url": "quiz6a.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 6",
+  "body": " Quiz 6      LE #1: I can interpret the meaning of the slope in a linear relationship.       Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of hours studied  Exam score (percent)    0  52    2  64    4  76    6  88    8  100      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the exam score improves by 6% for each additional hour studied.     Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,0) and (10,650).    The slope is . They are traveling at 65 miles per hour.    "
+},
+{
+  "id": "quiz6a-2",
+  "level": "2",
+  "url": "quiz6a.html#quiz6a-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "    LE #1: I can interpret the meaning of the slope in a linear relationship.    "
+},
+{
+  "id": "quiz6a-3",
+  "level": "2",
+  "url": "quiz6a.html#quiz6a-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of hours studied  Exam score (percent)    0  52    2  64    4  76    6  88    8  100      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the exam score improves by 6% for each additional hour studied.   "
+},
+{
+  "id": "quiz6a-4",
+  "level": "2",
+  "url": "quiz6a.html#quiz6a-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": " Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,0) and (10,650).    The slope is . They are traveling at 65 miles per hour.   "
+},
+{
+  "id": "quiz6b",
+  "level": "1",
+  "url": "quiz6b.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 6",
+  "body": " Quiz 6      LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.        Determine whether the given relationships are linear. If a relationship is linear, find an equation to describe the relationship.        x  y    0  14    2  8    4  2    6  -4    8  -10      x  y    0  5    3  10    6  20    9  40    12  80       For the table on the left: The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:  For the table on the right:  The rate of change is not constant therefore this is not linear.        Graph of a parabola    Line through (1,5) and (5,2)      Graph on the left:  The graph is not a straight line and therefore not linear.  Graph on the right:  The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Using the point we can now write the equation of the line:      "
+},
+{
+  "id": "quiz6b-2",
+  "level": "2",
+  "url": "quiz6b.html#quiz6b-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "    LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.    "
+},
+{
+  "id": "quiz6b-3",
+  "level": "2",
+  "url": "quiz6b.html#quiz6b-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "   Determine whether the given relationships are linear. If a relationship is linear, find an equation to describe the relationship.        x  y    0  14    2  8    4  2    6  -4    8  -10      x  y    0  5    3  10    6  20    9  40    12  80       For the table on the left: The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:  For the table on the right:  The rate of change is not constant therefore this is not linear.        Graph of a parabola    Line through (1,5) and (5,2)      Graph on the left:  The graph is not a straight line and therefore not linear.  Graph on the right:  The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Using the point we can now write the equation of the line:     "
+},
+{
+  "id": "quiz6c",
+  "level": "1",
+  "url": "quiz6c.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 6",
+  "body": " Quiz 6       LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.       LE #5 Solve the following equations for .                                             LE#1: Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of Styrofoam cups in a stack  Height of the stack (in centimeters)    6  15    12  23    18  31    24  39    30  47      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the height increases by approximately 1.333 centimeters for each additional cup that is added to the stack.     LE#1: Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,30000) and (20,0).    The slope is . The pool is being drained at a rate of 1500 gallons per hour.         LE#2: Determine whether the given relationship is linear. If the relationship is linear, find an equation to describe the relationship.        x  y    0  12    2  8    4  2    6  -6    8  -16         The rate of change is not constant therefore this is not linear.         0  12    2  8    4  4    6  0    8  -4         The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:         Line through (0,2) and (-3,3)        The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Since we have the -intercept of we can now write the equation of the line:        An exponential curve       The graph is not a straight line and therefore not linear.          LE #3 The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-3,-4) and (2,-1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .                  LE #4 The average family's premium for employer provided insurance in Michigan jumped from $6,817 in 2000 to $12,034 in 2009. (Source: GR Press, September 18, 2009). Assume that the growth is linear.     Determine the equation of a linear function that relates the average family's premium for employer provided insurance in Michigan to the number of years since 2000.    We are essentially given two ordered pairs in the introduction to the problem, and . Note we adjusted the input values to be years since 2000 instead of the year itself. We now use those points to find the equation of the line. Because we know the vertical intercept we can write the line in slope-intercept form:       Based on your model, what do you predict the average family's premium for employer provided insurance in Michigan will be in 2015?    For the year 2015, we have an input of 15 (2015-2000), which we substitute into our equation.  We would expect the average premium in 2015 to be $15,512.      Based on your model, when will the average family's premium for employer provided insurance in Michigan be $20,000?    We have an output of 20000, which we substitute into the equation.   We would expect premiums to reach $20,000 in 2022.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the average premium is increasing by 579.67 dollars per year.      "
+},
+{
+  "id": "quiz6c-2-1",
+  "level": "2",
+  "url": "quiz6c.html#quiz6c-2-1",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "    LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.   "
+},
+{
+  "id": "quiz6c-2-2",
+  "level": "2",
+  "url": "quiz6c.html#quiz6c-2-2",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "   LE #5 Solve the following equations for .                                       "
+},
+{
+  "id": "quiz6c-3-1",
+  "level": "2",
+  "url": "quiz6c.html#quiz6c-3-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "   LE#1: Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of Styrofoam cups in a stack  Height of the stack (in centimeters)    6  15    12  23    18  31    24  39    30  47      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the height increases by approximately 1.333 centimeters for each additional cup that is added to the stack.   "
+},
+{
+  "id": "quiz6c-3-2",
+  "level": "2",
+  "url": "quiz6c.html#quiz6c-3-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": " LE#1: Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,30000) and (20,0).    The slope is . The pool is being drained at a rate of 1500 gallons per hour.   "
+},
+{
+  "id": "quiz6c-4-1",
+  "level": "2",
+  "url": "quiz6c.html#quiz6c-4-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "   LE#2: Determine whether the given relationship is linear. If the relationship is linear, find an equation to describe the relationship.        x  y    0  12    2  8    4  2    6  -6    8  -16         The rate of change is not constant therefore this is not linear.         0  12    2  8    4  4    6  0    8  -4         The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:         Line through (0,2) and (-3,3)        The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Since we have the -intercept of we can now write the equation of the line:        An exponential curve       The graph is not a straight line and therefore not linear.    "
+},
+{
+  "id": "quiz6c-5-1",
+  "level": "2",
+  "url": "quiz6c.html#quiz6c-5-1",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "   LE #3 The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-3,-4) and (2,-1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .            "
+},
+{
+  "id": "quiz6c-6-1",
+  "level": "2",
+  "url": "quiz6c.html#quiz6c-6-1",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "   LE #4 The average family's premium for employer provided insurance in Michigan jumped from $6,817 in 2000 to $12,034 in 2009. (Source: GR Press, September 18, 2009). Assume that the growth is linear.     Determine the equation of a linear function that relates the average family's premium for employer provided insurance in Michigan to the number of years since 2000.    We are essentially given two ordered pairs in the introduction to the problem, and . Note we adjusted the input values to be years since 2000 instead of the year itself. We now use those points to find the equation of the line. Because we know the vertical intercept we can write the line in slope-intercept form:       Based on your model, what do you predict the average family's premium for employer provided insurance in Michigan will be in 2015?    For the year 2015, we have an input of 15 (2015-2000), which we substitute into our equation.  We would expect the average premium in 2015 to be $15,512.      Based on your model, when will the average family's premium for employer provided insurance in Michigan be $20,000?    We have an output of 20000, which we substitute into the equation.   We would expect premiums to reach $20,000 in 2022.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the average premium is increasing by 579.67 dollars per year.    "
+},
+{
   "id": "BSO1_PP",
   "level": "1",
   "url": "BSO1_PP.html",
