@@ -791,6 +791,11 @@ given <m>f(a)</m> and explain its meaning, and determine what inputs make sense.
         <task workspace="0.5in">
             <statement>
                 <p>
+                 Based on your model, in what year will there be 10 billion tons of carbon released into the atmosphere from burning fossil fuels.   
+                </p>
+            </statement>
+            <solution>
+                <p>
                    We are given the output value, so we can substitute directly into our model, and then solve for the input value. 
                    <md>
                     10=0.108t+1.589
@@ -810,7 +815,7 @@ given <m>f(a)</m> and explain its meaning, and determine what inputs make sense.
                 <p>
                     Based on the model, in 2028 there will be 10 billion tons of carbon released into the atmosphere from burning fossil fuels.  
                 </p>
-            </statement>
+            </solution>
         </task>
     </exercise>
 </worksheet>

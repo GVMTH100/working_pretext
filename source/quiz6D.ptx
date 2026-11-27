@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz6D" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Linear Equations #4</title>
+  
+  <objectives>
+    <ul>
+        
+                <li>    <p>
+                    <alert>LE #4:</alert> Given a linear word situation, I can make an equation, identify and explain the meaning of slope in the
+context, identify and explain the <m>y</m>-intercept in the context, find <m>f(a)</m> and explain its meaning, find <m>x</m>
+given <m>f(a)</m> and explain its meaning, and determine what inputs make sense.
+                </p></li>
+        
+    </ul>
+  </objectives>
+
+
+    <exercise>
+        <introduction>
+            <p>
+              The manager of an apartment complex with 120 units has found that the demand for the units is approximately linear in terms of rental price. When the rent was $2400 only 15 units were rented. When the rent was $1200 then 115 units were rented. 
+            </p>
+        </introduction>
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Determine the equation for the linear function that describes the demand for apartments in terms of the rental price
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    We are essentially given two ordered pairs in the introduction to the problem, <m>(2400,15)</m> and <m>(1200,115)</m>. 
+                    We now use those points to find the equation of the line.
+                    <md> m=\frac{115-15}{1200-2400}=\frac{100}{-1200}=-\frac{1}{12}</md>
+                    We can use the point <m>(2400,15)</m> and our slope and write the function in point-slope form:
+                    <md>D(p)=-\frac{1}{12}(p-2400)+15</md>
+                </p>
+            </solution>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                Based on your model, what do you predict the demand will be at a price of $1500.  
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    We are given a price (input value) for this model and can substitute the value for <m>p</m>.
+                    <md>D(1500)=-\frac{1}{12}(1500-2400)+15</md>
+                    <md>P(1500)=90</md>
+                    We would expect at a price of $1500, 90 units would be rented.
+                </p>
+            </solution>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Based on your model, at what price will 50 units be rented?
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    We have an output of 50, which we substitute into the equation.
+                    <md>50=-\frac{1}{12}(p-2400)+15</md>
+                    <md>35=-\frac{1}{12}(p-2400)</md>
+                    <md>-420=p-2400</md>
+                    <md>1980=p</md>
+                    We would expect 50 units to be rented at a price of $1980.
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                   What does the slope of your equation tell you about the problem situation? 
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    The slope tells us that the rentals decrease by <m>\frac{1}{12}</m> units per dollar increase in price.
+                    Alternatively, we can say that we have 1 fewer unit for every $12 price increase.
+                </p>
+            </solution>
+        </task>
+        
+    </exercise>
+
+   
+</worksheet>

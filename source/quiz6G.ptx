@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz6g" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Graphing #2</title>
+
+    <objectives>
+                    <ul>
+                <li>    <p>
+                    <alert>G #2:</alert> I can sketch qualitative graphs given a written situation.     
+                </p></li>
+                    </ul>
+            
+    </objectives>
+
+    <exercise>
+        <statement>
+        <p>
+            A vase is being filled with water at a constant rate, draw a qualitative graph that shows the height of the 
+            water at a given time. 
+        </p>
+        <sidebyside>
+        <image source="quiz6F.png" width="40%">
+            <shortdescription>Image of a vase with the width varying with height.</shortdescription>
+        </image>
+        <image source="BlankGrid10.png">
+            <shortdescription>Blank grid for drawing</shortdescription>
+        </image>
+        </sidebyside>
+        </statement>
+        <solution>
+            <p>
+                The graph will be increasing the fastest when the height is increasing fastest.  This will occur when
+                the the vase is the narrowest.
+            </p>
+            <image source="MTvaseS.png">
+                <shortdescription>A graphical representation of height of the water</shortdescription>
+            </image>
+        </solution>
+    </exercise>
+
+</worksheet>

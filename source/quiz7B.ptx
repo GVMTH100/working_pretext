@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz7B" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quiz 7</title>
+  
+ <page> 
+<exercise>
+    <introduction>
+        <p>
+            <alert>LE #6:</alert> A dog gains weight approximately linearly during the first year of its life.  The table below gives the weight in pounds of dog at different times in its life.
+        </p>
+        <tabular left="minor" right="minor" bottom="minor" top="minor" halign="center">
+            <row>
+                <cell>Age (in weeks)</cell>
+                <cell>8</cell>
+                <cell>12</cell>
+                <cell>16</cell>
+                <cell>20</cell>
+                <cell>24</cell>
+                <cell>28</cell>
+            </row>
+            <row>
+                <cell>Weight (in pounds)</cell>
+                <cell>9.0</cell>
+                <cell>13.5</cell>
+                <cell>18.0</cell>
+                <cell>24.8</cell>
+                <cell>29.3</cell>
+                <cell>33.8</cell>
+            </row>
+        </tabular>
+    </introduction>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+            Using linear regression, find a linear model that describes the dog’s weight (in pounds), <m>W</m>, in terms of its age (in weeks), <m>A</m>.   
+            </p>
+        </statement>
+        <solution>
+            <image source="Q7A1.png">
+                <shortdescription>Screenshot of regression result on Desmos.</shortdescription>
+            </image>
+            <p>
+              The regression model for this set is <m>W=1.272A-1.511</m>.  
+            </p>
+        </solution>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+              Based on your model, how much will the dog weigh at the end of one year (week 52)?    
+            </p>
+        </statement>
+        <solution>
+            <p>
+                We are given the number of weeks, which is our input value, so we can substitute into <m>A</m>.
+                <md>
+                    W=1.272(52)-1.511
+                </md>
+                <md>
+                    W=64.633
+                </md>
+                Therefore a 52 week dog should weigh 64.633 pounds.
+                
+            </p>
+        </solution>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+            During which week does the dog weigh 50 pounds? 
+            </p>
+        </statement>
+        <solution>
+            <p>
+                In this case, we are given an output value of 50 pounds, we can substitute 50 in for <m>W</m> and solve for <m>A</m>.
+                <md>50=1.272A-1.511</md>
+                <md>51.511=1.272A</md>
+                <md>40.49=A</md>
+                The dog's weight should be 50 pounds in week 40.
+            </p>
+        </solution>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+            What does the slope of your model tell us about the situation?  What are the units of the slope?  
+            </p>
+        </statement>
+        <solution>
+            <p>
+                The slope tells us that the weight of the dog is increasing by 1.272 pounds per week.  (UNITS: pounds per week)
+            </p>
+        </solution>
+    </task>
+</exercise>
+</page>
+<page>
+<exercise workspace="2.5in">
+    <statement>
+        <p>
+            <alert>LE #7 </alert>Solve the following system of equations by substitution, elimination, or graphing.  You must show work to receive credit.
+            <md>
+                3x+4y=-2
+            </md>
+            <md>
+                2x+2y=-3
+            </md>
+            
+        </p>
+    </statement>
+    <solution>
+        <p>
+            <alert>Using elimination: </alert>
+                To eliminate <m>x</m> we multiply the first equation by 2 and the second equation by -3:
+                <md>(2):\qquad 3x+4y=-2</md>
+                <md>(-3):\qquad 2x+2y=-3</md>
+                We add the resulting equations to get an equation in terms of <m>y</m>:
+                <md>6x+8y=-4</md>
+                <md>\underline{-6x-6y=9}</md>
+                <md>2y=5</md>
+                Finally, we solve for <m>y</m>:
+                <md>\frac{2y}{2}=\frac{5}{2}</md>
+                <md>y=2.5</md>
+                To eliminate <m>y</m> we multiply the first equation by -2 and the second equation by 4:
+                <md>(-2):\qquad 3x+4y=-2</md>
+                <md>(4):\qquad 2x+2y=-3</md>
+                We add the resulting equations to get an equation in terms of <m>x</m>:
+                <md>-6x-8y=4</md>
+                <md>\underline{8x+8y=-12}</md>
+                <md>2x=-8</md>
+                Finally we solve for <m>x</m>:
+                <md>\frac{2x}{2}=\frac{-8}{2}</md>
+                <md>x=-4</md>
+                Pulling the <m>x</m> and <m>y</m> values together, give us a solution of <m>(-4,2.5)</m>.
+        </p>
+    </solution>
+</exercise>
+
+<exercise workspace="2.5in">
+    <statement>
+        <p>
+            <alert>LE #7 </alert>Solve the following system of equations using a method other than the one use used in the previous question.  You must show work to receive credit.
+            <md>
+                3x+4y=-2
+            </md>
+            <md>
+                2x+2y=-3
+            </md>
+            
+        </p>
+    </statement>
+    <solution>
+       <p>
+                <alert>Graphically: </alert>
+                We graph both equations and find the point of intersection:
+            </p>
+            <image source="Q7A4.png">
+                <shortdescription>Graph of the two lines with the intersection labeled.</shortdescription>
+            </image>
+            <p>
+                The point of intersection gives us our solution of <m>(-4,2.5)</m>.
+            </p>
+    </solution>
+</exercise>
+</page>  
+
+    
+</worksheet>

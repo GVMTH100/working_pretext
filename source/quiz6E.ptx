@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz6E" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Linear Equations #5</title>
+  
+  <objectives>
+    <ul>
+        
+        <li>
+                <p>
+                    <alert>LE #5:</alert> I can solve linear equations symbolically or with a graph. 
+                </p>
+            </li>
+    </ul>
+  </objectives>
+
+<exercise>
+    <introduction>
+        <p>
+            Solve the following equations for <m>x</m>.
+        </p>
+    </introduction>
+    <task workspace="0.75in">
+        <statement>
+            <p>
+                <m>5x-12=9x+14</m>
+            </p>
+        </statement>
+        <solution>
+            <p>
+                <md>5x-12=9x+14</md>
+                <md>5x-12-9x=9x+14-9x</md>
+                <md>-4x-12=14</md>
+                <md>-4x-12+12=14+12</md>
+                <md>-4x=26</md>
+                <md>\frac{-4x}{-4}=\frac{26}{-4}</md>
+                <md>x=-6.5</md>
+            </p>
+        </solution>
+    </task>
+    <task workspace="0.75in">
+        <statement>
+            <p>
+                <m>5(2x-3)+12=2x+2</m>
+            </p>
+        </statement>
+        <solution>
+            <p>
+                <md>5(2x-3)+12=2x+2</md>
+                <md>10x-15+12=2x+2</md>
+                <md>10x-3=2x+2</md>
+                <md>10x-3-2x=2x+2-2x</md>
+                <md>8x-3=2</md>
+                <md>8x-3+3=2+3</md>
+                <md>8x=5</md>
+                <md>\frac{8x}{8}=\frac{5}{8}</md>
+                <md>x=\frac{5}{8}</md>
+            </p>
+        </solution>
+    </task>
+</exercise>
+
+</worksheet>

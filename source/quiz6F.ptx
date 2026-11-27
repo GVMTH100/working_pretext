@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz6f" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Graphing #1</title>
+
+    <objectives>
+                    <ul>
+                        <li>    <p>
+                    <alert>G #1:</alert> I can create an accurate scatterplot (by
+                    hand and Desmos) given a set of data including proper labels
+                    and scale.                
+                </p></li>
+            </ul>
+            
+    </objectives>
+
+    <exercise>
+        <p>
+            The table below shows the number hours a student studied for an exam and the resulting score on the exam. Create a scatter plot of the data presented. Label your axes. Choose a suitable 
+            scale that ensures all data points are visible without leaving excessive blank space.
+        </p>
+        <sidebyside>
+             <tabular halign="center">
+                <row bottom="minor">
+                    <cell>Hours studied</cell>
+                    <cell>Test Score</cell>
+                </row>
+                <row>
+                    <cell>1</cell>
+                    <cell>52</cell>
+                </row>
+                <row>
+                    <cell>2</cell>
+                    <cell>56</cell>
+                </row>
+                <row>
+                    <cell>2</cell>
+                    <cell>60</cell>
+                </row>
+                <row>
+                    <cell>3</cell>
+                    <cell>62</cell>
+                </row>
+                <row>
+                    <cell>4</cell>
+                    <cell>67</cell>
+                </row>
+                <row>
+                    <cell>5</cell>
+                    <cell>72</cell>
+                </row>
+                <row>
+                    <cell>5</cell>
+                    <cell>77</cell>
+                </row>
+                <row>
+                    <cell>6</cell>
+                    <cell>75</cell>
+                </row>
+                <row>
+                    <cell>7</cell>
+                    <cell>88</cell>
+                </row>
+            </tabular>
+            <image source="BlankGrid15.png">
+                <shortdescription>Blank grid for graphing</shortdescription>
+            </image>
+        </sidebyside>
+        <solution>
+            <image source="quiz6E.png" width="40%">
+                <shortdescription>The data points plotted</shortdescription>
+            </image>
+        </solution>
+    </exercise>
+   
+    <exercise>
+        <p>
+            Recreate the graph above on Desmos. 
+        </p>
+    </exercise>
+
+    </worksheet>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz7A" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quiz 7</title>
+  
+  <page>
+  <objectives>
+    <ul>
+                 <li>    <p>
+                    <alert>G #2:</alert> I can sketch qualitative graphs given a written situation.     
+                </p></li>
+                <li>    <p>
+                    <alert>G #3:</alert> I can describe a situation given a qualitative graph 
+                    with defined inputs and outputs.     
+                </p></li>
+                <li>    <p>
+                    <alert>LE #6:</alert> Given a data set, I can make a linear regression model on Desmos, identify and explain the meaning of
+slope in the context, identify and explain the <m>y</m>-intercept in the context, find <m>f(a)</m> and explain its meaning,
+find <m>x</m> given <m>f(a)</m> and explain its meaning.     
+                </p></li>
+                <li>    <p>
+                    <alert>LE #7:</alert> Given a system of linear equations, or a word situation, or data sets I can create a system of equations as
+applicable and solve the system.  
+                </p></li>
+    </ul>
+  </objectives>
+
+  <exercise>
+    <statement>
+        <p>
+            <alert>G #2: </alert>Consider a racer that starts out the race at a constant speed.  About halfway through the race
+            they stop to rest.  They then finish the race at a slower speed than they started it.  Draw a graph to represent the 
+            runner's distance from the start line in terms of the time since the start of the race.   
+        </p>
+        <image source="BlankGrid10.png" width="60%">
+            <shortdescription>Blank grid for drawing</shortdescription>
+        </image>
+       </statement>
+        <solution>
+            <p>
+                Because she is running at a constant rate we start out along an increasing straight line. To indicate the period of 
+                rest we draw a horizontal line.  The final segment should not be as steep as the initial line segment. 
+            </p>
+            <image source="Q7A2.png" width="40%">
+                <shortdescription>A graphical representation of the scenario.</shortdescription>
+            </image>
+        </solution>
+    </exercise>
+</page>
+<page>
+     <exercise>
+        <introduction>
+        <p>
+            <alert>G #3: </alert>The graph below shows the distance from the starting line for one runner in a race.  Use the information in 
+            the graph to answer the questions that follow.
+        </p>
+        <image source="Q7A3.png" width="40%">
+            <shortdescription>A graph showing the position of a runner at given times.</shortdescription>
+        </image>
+        </introduction>
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    At which of the marked points is the runner moving towards the finish line?  (Select all that apply)
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    The vertical axis shows the distance from the starting line, so the runner is moving toward the finish
+                    line when the function is increasing, which happens at points A, D, and F. 
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    At which of the marked points is the runner stopped? (Select all that apply)
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    The runner is stopped when on a horizontal line, which occurs at points C and E.
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    At which of the marked points is the runner moving the fastest?  (Select all that apply)
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    The runner is moving the fastest when the line is the steepest, which occurs at point F.
+                </p>
+            </solution>
+        </task>
+    </exercise>
+</page>
+
+
+    
+</worksheet>

@@ -1,0 +1,236 @@
+<worksheet xml:id="ws-SSE">
+    <title>Systems of Equations</title>
+    
+    
+    <example>
+        <introduction>
+            <p>
+               Recall: A solution to an equation in two variables is any <m>(a, b)</m> pair that satisfies the equation.  
+	Determine which of the following order pairs are solutions to the equation <m>y=3x-4</m>.
+ 
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    <m>(3,5)</m>
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    <m>(4,7)</m>
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    <m>(0.5,-3.5)</m>
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    <m>(-\frac{1}{3},-5)</m>
+                </p>
+            </statement>
+        </task>
+      
+    </example>
+    <p>
+       A <alert>system of linear equations in two variables</alert> (linear system) consists of two or more linear equations in two variables.  Example:
+       <md>
+        y=5x+3
+       </md>
+       <md>
+        x-y=3
+       </md>
+       
+    </p>
+    <p>
+        We say that an ordered pair <m>(a, b)</m> is a solution of a system of two equations in two variables if it satisfies both equations.  The solution set of a system is the set of all solutions of the system.  We solve a system by finding its solution set.  
+    </p>
+    <example>
+        <introduction>
+            <p>
+                Solve the system:
+                <md>
+                    2x-y=16
+                </md>
+                <md>
+                    3x+5y=-34
+                </md>
+                
+            </p>
+        </introduction>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    <alert>Method 1: Elimination</alert>
+                </p>
+            </statement>
+        </task>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    <alert>Method 2: Substitution</alert>
+                </p>
+            </statement>
+        </task>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    <alert>Method 3: Graphical</alert>
+                </p>
+            </statement>
+        </task>
+    </example>
+    <example>
+        <introduction>
+            <p>
+                Solve the following systems by the indicated method.
+            </p>
+        </introduction>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    Using elimination solve: 
+                    <md>
+                        5x-2y=7
+                    </md>
+                    <md>10x+8y=2</md>
+                    
+                </p>
+            </statement>
+        </task>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    Using a graph solve:
+                    <md>
+                        3x+2y=1
+                    </md>
+                    <md>
+                        x+y=3
+                    </md>
+                    
+                </p>
+            </statement>
+        </task>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    Solve using substitution:
+                    <md>
+                        x=12+3y
+                    </md>
+                    <md>
+                        4x-2y=-2
+                    </md>
+                    
+                </p>
+            </statement>
+        </task>
+    </example>
+    <example>
+        <introduction>
+            <p>
+                Solve the following systems of equations:
+            </p>
+        </introduction>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    
+                    <md>
+                        6x-3y=12
+                    </md>
+                    <md>
+                        y=2x-4
+                    </md>
+                    
+                </p>
+            </statement>
+        </task>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    
+                    <md>
+                        y=2x-2
+                    </md>
+                    <md>
+                       12x-y=22
+                    </md>
+                    
+                </p>
+            </statement>
+        </task>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    
+                    <md>
+                        3x-2y=6
+                    </md>
+                    <md>
+                        -6y+4x=16
+                    </md>
+                    
+                </p>
+            </statement>
+        </task>
+    </example>
+    <p>
+        <alert>Definition:</alert>
+        <ul>
+            <li>
+                <p>
+                   A consistent system is a system with a solution.   
+                </p>
+                <ul>
+                    <li>
+                        <p>
+                            A dependent system is a system with infinite solutions. 
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            An independent system is a system with a unique solution.  
+                        </p>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <p>
+                  An inconsistent system is a system with no solution.    
+                </p>
+            </li>
+        </ul>
+    </p>
+
+    <example workspace="2in">
+        <introduction>
+            <p>
+                A 9000-seat amphitheater has tickets for sale at $35 and $62.  How many tickets were sold at each price if a sellout performance generated total revenue of $382,500?
+            </p>
+        </introduction>
+    </example>
+    <example workspace="2in">
+        <introduction>
+            <p>
+                An auditorium has 360 balcony seats and 1200 main-level seats.  If tickets for balcony seats cost $10 less than tickets for main-level seats, what should the prices be for each type of ticket so that the total revenue from a sellout performance will be $33,840?
+            </p>
+        </introduction>
+    </example>
+    <example workspace="2in">
+        <introduction>
+            <p>
+                A person invested three times as much in an account that earned 10.4% interest than they did in an account that earned 12.2% interest.  How much money did they invest in each account if they earned a total of $217 in one year?
+            </p>
+        </introduction>
+    </example>
+</worksheet>
