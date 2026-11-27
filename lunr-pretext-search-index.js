@@ -748,6 +748,78 @@ var ptx_lunr_docs = [
   "body": " Find if . Explain what it means in context of the problem.  "
 },
 {
+  "id": "ws-SSE",
+  "level": "1",
+  "url": "ws-SSE.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Systems of Equations",
+  "body": " Systems of Equations    Recall: A solution to an equation in two variables is any pair that satisfies the equation. Determine which of the following order pairs are solutions to the equation .                                A system of linear equations in two variables (linear system) consists of two or more linear equations in two variables. Example:    We say that an ordered pair is a solution of a system of two equations in two variables if it satisfies both equations. The solution set of a system is the set of all solutions of the system. We solve a system by finding its solution set.    Solve the system:        Method 1: Elimination        Method 2: Substitution        Method 3: Graphical        Solve the following systems by the indicated method.     Using elimination solve:        Using a graph solve:        Solve using substitution:         Solve the following systems of equations:                             Definition:    A consistent system is a system with a solution.    A dependent system is a system with infinite solutions.    An independent system is a system with a unique solution.      An inconsistent system is a system with no solution.       A 9000-seat amphitheater has tickets for sale at $35 and $62. How many tickets were sold at each price if a sellout performance generated total revenue of $382,500?      An auditorium has 360 balcony seats and 1200 main-level seats. If tickets for balcony seats cost $10 less than tickets for main-level seats, what should the prices be for each type of ticket so that the total revenue from a sellout performance will be $33,840?      A person invested three times as much in an account that earned 10.4% interest than they did in an account that earned 12.2% interest. How much money did they invest in each account if they earned a total of $217 in one year?    "
+},
+{
+  "id": "ws-SSE-2",
+  "level": "2",
+  "url": "ws-SSE.html#ws-SSE-2",
+  "type": "Example",
+  "number": "52",
+  "title": "",
+  "body": "  Recall: A solution to an equation in two variables is any pair that satisfies the equation. Determine which of the following order pairs are solutions to the equation .                               "
+},
+{
+  "id": "ws-SSE-5",
+  "level": "2",
+  "url": "ws-SSE.html#ws-SSE-5",
+  "type": "Example",
+  "number": "53",
+  "title": "",
+  "body": "  Solve the system:        Method 1: Elimination        Method 2: Substitution        Method 3: Graphical     "
+},
+{
+  "id": "ws-SSE-6",
+  "level": "2",
+  "url": "ws-SSE.html#ws-SSE-6",
+  "type": "Example",
+  "number": "54",
+  "title": "",
+  "body": "  Solve the following systems by the indicated method.     Using elimination solve:        Using a graph solve:        Solve using substitution:      "
+},
+{
+  "id": "ws-SSE-7",
+  "level": "2",
+  "url": "ws-SSE.html#ws-SSE-7",
+  "type": "Example",
+  "number": "55",
+  "title": "",
+  "body": "  Solve the following systems of equations:                           "
+},
+{
+  "id": "ws-SSE-9",
+  "level": "2",
+  "url": "ws-SSE.html#ws-SSE-9",
+  "type": "Example",
+  "number": "56",
+  "title": "",
+  "body": "  A 9000-seat amphitheater has tickets for sale at $35 and $62. How many tickets were sold at each price if a sellout performance generated total revenue of $382,500?   "
+},
+{
+  "id": "ws-SSE-10",
+  "level": "2",
+  "url": "ws-SSE.html#ws-SSE-10",
+  "type": "Example",
+  "number": "57",
+  "title": "",
+  "body": "  An auditorium has 360 balcony seats and 1200 main-level seats. If tickets for balcony seats cost $10 less than tickets for main-level seats, what should the prices be for each type of ticket so that the total revenue from a sellout performance will be $33,840?   "
+},
+{
+  "id": "ws-SSE-11",
+  "level": "2",
+  "url": "ws-SSE.html#ws-SSE-11",
+  "type": "Example",
+  "number": "58",
+  "title": "",
+  "body": "  A person invested three times as much in an account that earned 10.4% interest than they did in an account that earned 12.2% interest. How much money did they invest in each account if they earned a total of $217 in one year?   "
+},
+{
   "id": "CH-Homework-2",
   "level": "1",
   "url": "CH-Homework-2.html",
@@ -2251,139 +2323,175 @@ var ptx_lunr_docs = [
   "body": "   LE #4 The average family's premium for employer provided insurance in Michigan jumped from $6,817 in 2000 to $12,034 in 2009. (Source: GR Press, September 18, 2009). Assume that the growth is linear.     Determine the equation of a linear function that relates the average family's premium for employer provided insurance in Michigan to the number of years since 2000.    We are essentially given two ordered pairs in the introduction to the problem, and . Note we adjusted the input values to be years since 2000 instead of the year itself. We now use those points to find the equation of the line. Because we know the vertical intercept we can write the line in slope-intercept form:       Based on your model, what do you predict the average family's premium for employer provided insurance in Michigan will be in 2015?    For the year 2015, we have an input of 15 (2015-2000), which we substitute into our equation.  We would expect the average premium in 2015 to be $15,512.      Based on your model, when will the average family's premium for employer provided insurance in Michigan be $20,000?    We have an output of 20000, which we substitute into the equation.   We would expect premiums to reach $20,000 in 2022.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the average premium is increasing by 579.67 dollars per year.    "
 },
 {
-  "id": "quiz6a",
+  "id": "quiz6all",
   "level": "1",
-  "url": "quiz6a.html",
+  "url": "quiz6all.html",
   "type": "Worksheet",
   "number": "",
   "title": "Quiz 6",
-  "body": " Quiz 6      LE #1: I can interpret the meaning of the slope in a linear relationship.       Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of hours studied  Exam score (percent)    0  52    2  64    4  76    6  88    8  100      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the exam score improves by 6% for each additional hour studied.     Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,0) and (10,650).    The slope is . They are traveling at 65 miles per hour.    "
+  "body": " Quiz 6      LE #1: I can interpret the meaning of the slope in a linear relationship.     LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.     LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.    LE #4: Given a linear word situation, I can make an equation, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning, and determine what inputs make sense.    LE #5: I can solve linear equations symbolically or with a graph.     G #1: I can create an accurate scatterplot (by hand and Desmos) given a set of data including proper labels and scale.    G #2: I can sketch qualitative graphs given a written situation.    G #3: I can describe a situation given a qualitative graph with defined inputs and outputs.      Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of hours studied  Exam score (percent)    0  52    2  64    4  76    6  88    8  100      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the exam score improves by 6% for each additional hour studied.     Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,0) and (10,650).    The slope is . They are traveling at 65 miles per hour.       Determine whether the given relationships are linear. If a relationship is linear, find an equation to describe the relationship.        x  y    0  14    2  8    4  2    6  -4    8  -10      x  y    0  5    3  10    6  20    9  40    12  80       For the table on the left: The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:  For the table on the right:  The rate of change is not constant therefore this is not linear.        Graph of a parabola    Line through (1,5) and (5,2)      Graph on the left:  The graph is not a straight line and therefore not linear.  Graph on the right:  The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Using the point we can now write the equation of the line:        The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-2,3) and (3,1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .               The manager of an apartment complex with 120 units has found that the demand for the units is approximately linear in terms of rental price. When the rent was $2400 only 15 units were rented. When the rent was $1200 then 115 units were rented.     Determine the equation for the linear function that describes the demand for apartments in terms of the rental price    We are essentially given two ordered pairs in the introduction to the problem, and . We now use those points to find the equation of the line. We can use the point and our slope and write the function in point-slope form:       Based on your model, what do you predict the demand will be at a price of $1500.    We are given a price (input value) for this model and can substitute the value for .  We would expect at a price of $1500, 90 units would be rented.      Based on your model, at what price will 50 units be rented?    We have an output of 50, which we substitute into the equation.    We would expect 50 units to be rented at a price of $1980.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the rentals decrease by units per dollar increase in price. Alternatively, we can say that we have 1 fewer unit for every $12 price increase.       Solve the following equations for .                                           The table below shows the number hours a student studied for an exam and the resulting score on the exam. Create a scatter plot of the data presented. Label your axes. Choose a suitable scale that ensures all data points are visible without leaving excessive blank space.     Hours studied  Test Score    1  52    2  56    2  60    3  62    4  67    5  72    5  77    6  75    7  88     Blank grid for graphing      The data points plotted      Recreate the graph above on Desmos.    A vase is being filled with water at a constant rate, draw a qualitative graph that shows the height of the water at a given time.    Image of a vase with the width varying with height.    Blank grid for drawing     The graph will be increasing the fastest when the height is increasing fastest. This will occur when the the vase is the narrowest.   A graphical representation of height of the water       The graph below shows the distance from the starting line for one runner in a race. Use the information in the graph to answer the questions that follow.   A graph showing the position of a runner at given times.      At which of the marked points is the runner moving towards the finish line? (Select all that apply)    The vertical axis shows the distance from the starting line, so the runner is moving toward the finish line when the function is increasing, which happens at points A, C, and E.      At which of the marked points is the runner stopped? (Select all that apply)    The runner is stopped when on a horizontal line, which occurs at point B.      At which of the marked points is the runner moving the fastest? (Select all that apply)    The runner is moving the fastest when the line is the steepest, which occurs at point E.     "
 },
 {
-  "id": "quiz6a-2",
+  "id": "quiz6all-2",
   "level": "2",
-  "url": "quiz6a.html#quiz6a-2",
+  "url": "quiz6all.html#quiz6all-2",
   "type": "Objectives",
   "number": "",
   "title": "",
-  "body": "    LE #1: I can interpret the meaning of the slope in a linear relationship.    "
+  "body": "    LE #1: I can interpret the meaning of the slope in a linear relationship.     LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.     LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.    LE #4: Given a linear word situation, I can make an equation, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning, and determine what inputs make sense.    LE #5: I can solve linear equations symbolically or with a graph.     G #1: I can create an accurate scatterplot (by hand and Desmos) given a set of data including proper labels and scale.    G #2: I can sketch qualitative graphs given a written situation.    G #3: I can describe a situation given a qualitative graph with defined inputs and outputs.   "
 },
 {
-  "id": "quiz6a-3",
+  "id": "quiz6all-3",
   "level": "2",
-  "url": "quiz6a.html#quiz6a-3",
+  "url": "quiz6all.html#quiz6all-3",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
   "body": "  Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of hours studied  Exam score (percent)    0  52    2  64    4  76    6  88    8  100      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the exam score improves by 6% for each additional hour studied.   "
 },
 {
-  "id": "quiz6a-4",
+  "id": "quiz6all-4",
   "level": "2",
-  "url": "quiz6a.html#quiz6a-4",
+  "url": "quiz6all.html#quiz6all-4",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
   "body": " Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,0) and (10,650).    The slope is . They are traveling at 65 miles per hour.   "
 },
 {
-  "id": "quiz6b",
-  "level": "1",
-  "url": "quiz6b.html",
-  "type": "Worksheet",
-  "number": "",
-  "title": "Quiz 6",
-  "body": " Quiz 6      LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.        Determine whether the given relationships are linear. If a relationship is linear, find an equation to describe the relationship.        x  y    0  14    2  8    4  2    6  -4    8  -10      x  y    0  5    3  10    6  20    9  40    12  80       For the table on the left: The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:  For the table on the right:  The rate of change is not constant therefore this is not linear.        Graph of a parabola    Line through (1,5) and (5,2)      Graph on the left:  The graph is not a straight line and therefore not linear.  Graph on the right:  The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Using the point we can now write the equation of the line:      "
-},
-{
-  "id": "quiz6b-2",
+  "id": "quiz6all-5",
   "level": "2",
-  "url": "quiz6b.html#quiz6b-2",
-  "type": "Objectives",
-  "number": "",
-  "title": "",
-  "body": "    LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.    "
-},
-{
-  "id": "quiz6b-3",
-  "level": "2",
-  "url": "quiz6b.html#quiz6b-3",
+  "url": "quiz6all.html#quiz6all-5",
   "type": "Worksheet Exercise",
-  "number": "1",
+  "number": "3",
   "title": "",
   "body": "   Determine whether the given relationships are linear. If a relationship is linear, find an equation to describe the relationship.        x  y    0  14    2  8    4  2    6  -4    8  -10      x  y    0  5    3  10    6  20    9  40    12  80       For the table on the left: The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:  For the table on the right:  The rate of change is not constant therefore this is not linear.        Graph of a parabola    Line through (1,5) and (5,2)      Graph on the left:  The graph is not a straight line and therefore not linear.  Graph on the right:  The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Using the point we can now write the equation of the line:     "
 },
 {
-  "id": "quiz6c",
-  "level": "1",
-  "url": "quiz6c.html",
-  "type": "Worksheet",
-  "number": "",
-  "title": "Quiz 6",
-  "body": " Quiz 6       LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.       LE #5 Solve the following equations for .                                             LE#1: Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of Styrofoam cups in a stack  Height of the stack (in centimeters)    6  15    12  23    18  31    24  39    30  47      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the height increases by approximately 1.333 centimeters for each additional cup that is added to the stack.     LE#1: Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,30000) and (20,0).    The slope is . The pool is being drained at a rate of 1500 gallons per hour.         LE#2: Determine whether the given relationship is linear. If the relationship is linear, find an equation to describe the relationship.        x  y    0  12    2  8    4  2    6  -6    8  -16         The rate of change is not constant therefore this is not linear.         0  12    2  8    4  4    6  0    8  -4         The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:         Line through (0,2) and (-3,3)        The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Since we have the -intercept of we can now write the equation of the line:        An exponential curve       The graph is not a straight line and therefore not linear.          LE #3 The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-3,-4) and (2,-1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .                  LE #4 The average family's premium for employer provided insurance in Michigan jumped from $6,817 in 2000 to $12,034 in 2009. (Source: GR Press, September 18, 2009). Assume that the growth is linear.     Determine the equation of a linear function that relates the average family's premium for employer provided insurance in Michigan to the number of years since 2000.    We are essentially given two ordered pairs in the introduction to the problem, and . Note we adjusted the input values to be years since 2000 instead of the year itself. We now use those points to find the equation of the line. Because we know the vertical intercept we can write the line in slope-intercept form:       Based on your model, what do you predict the average family's premium for employer provided insurance in Michigan will be in 2015?    For the year 2015, we have an input of 15 (2015-2000), which we substitute into our equation.  We would expect the average premium in 2015 to be $15,512.      Based on your model, when will the average family's premium for employer provided insurance in Michigan be $20,000?    We have an output of 20000, which we substitute into the equation.   We would expect premiums to reach $20,000 in 2022.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the average premium is increasing by 579.67 dollars per year.      "
-},
-{
-  "id": "quiz6c-2-1",
+  "id": "quiz6all-6",
   "level": "2",
-  "url": "quiz6c.html#quiz6c-2-1",
-  "type": "Objectives",
-  "number": "",
-  "title": "",
-  "body": "    LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.   "
-},
-{
-  "id": "quiz6c-2-2",
-  "level": "2",
-  "url": "quiz6c.html#quiz6c-2-2",
-  "type": "Worksheet Exercise",
-  "number": "1",
-  "title": "",
-  "body": "   LE #5 Solve the following equations for .                                       "
-},
-{
-  "id": "quiz6c-3-1",
-  "level": "2",
-  "url": "quiz6c.html#quiz6c-3-1",
-  "type": "Worksheet Exercise",
-  "number": "2",
-  "title": "",
-  "body": "   LE#1: Consider the relationship displayed in the table below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).    Number of Styrofoam cups in a stack  Height of the stack (in centimeters)    6  15    12  23    18  31    24  39    30  47      The slope is found by taking the ratio of the change in the dependent variable to the change in the independent variable. The slope tells us that the height increases by approximately 1.333 centimeters for each additional cup that is added to the stack.   "
-},
-{
-  "id": "quiz6c-3-2",
-  "level": "2",
-  "url": "quiz6c.html#quiz6c-3-2",
-  "type": "Worksheet Exercise",
-  "number": "3",
-  "title": "",
-  "body": " LE#1: Consider the relationship displayed in the graph below. Determine the slope of this relationship and describe what it represents in context of the two variables. (Be sure your answer contains units).   Linear equation passing through the points (0,30000) and (20,0).    The slope is . The pool is being drained at a rate of 1500 gallons per hour.   "
-},
-{
-  "id": "quiz6c-4-1",
-  "level": "2",
-  "url": "quiz6c.html#quiz6c-4-1",
+  "url": "quiz6all.html#quiz6all-6",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
-  "body": "   LE#2: Determine whether the given relationship is linear. If the relationship is linear, find an equation to describe the relationship.        x  y    0  12    2  8    4  2    6  -6    8  -16         The rate of change is not constant therefore this is not linear.         0  12    2  8    4  4    6  0    8  -4         The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:         Line through (0,2) and (-3,3)        The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Since we have the -intercept of we can now write the equation of the line:        An exponential curve       The graph is not a straight line and therefore not linear.    "
+  "body": "  The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-2,3) and (3,1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .            "
 },
 {
-  "id": "quiz6c-5-1",
+  "id": "quiz6all-7",
   "level": "2",
-  "url": "quiz6c.html#quiz6c-5-1",
+  "url": "quiz6all.html#quiz6all-7",
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "",
-  "body": "   LE #3 The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-3,-4) and (2,-1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .            "
+  "body": "  The manager of an apartment complex with 120 units has found that the demand for the units is approximately linear in terms of rental price. When the rent was $2400 only 15 units were rented. When the rent was $1200 then 115 units were rented.     Determine the equation for the linear function that describes the demand for apartments in terms of the rental price    We are essentially given two ordered pairs in the introduction to the problem, and . We now use those points to find the equation of the line. We can use the point and our slope and write the function in point-slope form:       Based on your model, what do you predict the demand will be at a price of $1500.    We are given a price (input value) for this model and can substitute the value for .  We would expect at a price of $1500, 90 units would be rented.      Based on your model, at what price will 50 units be rented?    We have an output of 50, which we substitute into the equation.    We would expect 50 units to be rented at a price of $1980.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the rentals decrease by units per dollar increase in price. Alternatively, we can say that we have 1 fewer unit for every $12 price increase.    "
 },
 {
-  "id": "quiz6c-6-1",
+  "id": "quiz6all-8",
   "level": "2",
-  "url": "quiz6c.html#quiz6c-6-1",
+  "url": "quiz6all.html#quiz6all-8",
   "type": "Worksheet Exercise",
   "number": "6",
   "title": "",
-  "body": "   LE #4 The average family's premium for employer provided insurance in Michigan jumped from $6,817 in 2000 to $12,034 in 2009. (Source: GR Press, September 18, 2009). Assume that the growth is linear.     Determine the equation of a linear function that relates the average family's premium for employer provided insurance in Michigan to the number of years since 2000.    We are essentially given two ordered pairs in the introduction to the problem, and . Note we adjusted the input values to be years since 2000 instead of the year itself. We now use those points to find the equation of the line. Because we know the vertical intercept we can write the line in slope-intercept form:       Based on your model, what do you predict the average family's premium for employer provided insurance in Michigan will be in 2015?    For the year 2015, we have an input of 15 (2015-2000), which we substitute into our equation.  We would expect the average premium in 2015 to be $15,512.      Based on your model, when will the average family's premium for employer provided insurance in Michigan be $20,000?    We have an output of 20000, which we substitute into the equation.   We would expect premiums to reach $20,000 in 2022.      What does the slope of your equation tell you about the problem situation?    The slope tells us that the average premium is increasing by 579.67 dollars per year.    "
+  "body": "  Solve the following equations for .                                         "
+},
+{
+  "id": "quiz6all-9",
+  "level": "2",
+  "url": "quiz6all.html#quiz6all-9",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": " The table below shows the number hours a student studied for an exam and the resulting score on the exam. Create a scatter plot of the data presented. Label your axes. Choose a suitable scale that ensures all data points are visible without leaving excessive blank space.     Hours studied  Test Score    1  52    2  56    2  60    3  62    4  67    5  72    5  77    6  75    7  88     Blank grid for graphing      The data points plotted    "
+},
+{
+  "id": "quiz6all-10",
+  "level": "2",
+  "url": "quiz6all.html#quiz6all-10",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": " Recreate the graph above on Desmos.  "
+},
+{
+  "id": "quiz6all-11",
+  "level": "2",
+  "url": "quiz6all.html#quiz6all-11",
+  "type": "Worksheet Exercise",
+  "number": "9",
+  "title": "",
+  "body": " A vase is being filled with water at a constant rate, draw a qualitative graph that shows the height of the water at a given time.    Image of a vase with the width varying with height.    Blank grid for drawing     The graph will be increasing the fastest when the height is increasing fastest. This will occur when the the vase is the narrowest.   A graphical representation of height of the water    "
+},
+{
+  "id": "quiz6all-12",
+  "level": "2",
+  "url": "quiz6all.html#quiz6all-12",
+  "type": "Worksheet Exercise",
+  "number": "10",
+  "title": "",
+  "body": "  The graph below shows the distance from the starting line for one runner in a race. Use the information in the graph to answer the questions that follow.   A graph showing the position of a runner at given times.      At which of the marked points is the runner moving towards the finish line? (Select all that apply)    The vertical axis shows the distance from the starting line, so the runner is moving toward the finish line when the function is increasing, which happens at points A, C, and E.      At which of the marked points is the runner stopped? (Select all that apply)    The runner is stopped when on a horizontal line, which occurs at point B.      At which of the marked points is the runner moving the fastest? (Select all that apply)    The runner is moving the fastest when the line is the steepest, which occurs at point E.    "
+},
+{
+  "id": "quiz7",
+  "level": "1",
+  "url": "quiz7.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 7",
+  "body": " Quiz 7      G #2: I can sketch qualitative graphs given a written situation.    G #3: I can describe a situation given a qualitative graph with defined inputs and outputs.    LE #6: Given a data set, I can make a linear regression model on Desmos, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning.    LE #7: Given a system of linear equations, or a word situation, or data sets I can create a system of equations as applicable and solve the system.       G #2: Consider a racer that starts out the race at a constant speed. About halfway through the race they stop to rest. They then finish the race at a slower speed than they started it. Draw a graph to represent the runner's distance from the start line in terms of the time since the start of the race.   Blank grid for drawing     Because she is running at a constant rate we start out along an increasing straight line. To indicate the period of rest we draw a horizontal line. The final segment should not be as steep as the initial line segment.   A graphical representation of the scenario.        G #3: The graph below shows the distance from the starting line for one runner in a race. Use the information in the graph to answer the questions that follow.   A graph showing the position of a runner at given times.      At which of the marked points is the runner moving towards the finish line? (Select all that apply)    The vertical axis shows the distance from the starting line, so the runner is moving toward the finish line when the function is increasing, which happens at points A, D, and F.      At which of the marked points is the runner stopped? (Select all that apply)    The runner is stopped when on a horizontal line, which occurs at points C and E.      At which of the marked points is the runner moving the fastest? (Select all that apply)    The runner is moving the fastest when the line is the steepest, which occurs at point F.        LE #6: A dog gains weight approximately linearly during the first year of its life. The table below gives the weight in pounds of dog at different times in its life.    Age (in weeks)  8  12  16  20  24  28    Weight (in pounds)  9.0  13.5  18.0  24.8  29.3  33.8       Using linear regression, find a linear model that describes the dog’s weight (in pounds), , in terms of its age (in weeks), .     Screenshot of regression result on Desmos.   The regression model for this set is .      Based on your model, how much will the dog weigh at the end of one year (week 52)?    We are given the number of weeks, which is our input value, so we can substitute into .  Therefore a 52 week dog should weigh 64.633 pounds.      During which week does the dog weigh 50 pounds?    In this case, we are given an output value of 50 pounds, we can substitute 50 in for and solve for .   The dog's weight should be 50 pounds in week 40.      What does the slope of your model tell us about the situation? What are the units of the slope?    The slope tells us that the weight of the dog is increasing by 1.272 pounds per week. (UNITS: pounds per week)        LE #7 Solve the following system of equations by substitution, elimination, or graphing. You must show work to receive credit.       Using elimination: To eliminate we multiply the first equation by 2 and the second equation by -3:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by -2 and the second equation by 4:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of .       LE #7 Solve the following system of equations using a method other than the one use used in the previous question. You must show work to receive credit.       Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of .    "
+},
+{
+  "id": "quiz7-2",
+  "level": "2",
+  "url": "quiz7.html#quiz7-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "    G #2: I can sketch qualitative graphs given a written situation.    G #3: I can describe a situation given a qualitative graph with defined inputs and outputs.    LE #6: Given a data set, I can make a linear regression model on Desmos, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning.    LE #7: Given a system of linear equations, or a word situation, or data sets I can create a system of equations as applicable and solve the system.   "
+},
+{
+  "id": "quiz7-3",
+  "level": "2",
+  "url": "quiz7.html#quiz7-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "   G #2: Consider a racer that starts out the race at a constant speed. About halfway through the race they stop to rest. They then finish the race at a slower speed than they started it. Draw a graph to represent the runner's distance from the start line in terms of the time since the start of the race.   Blank grid for drawing     Because she is running at a constant rate we start out along an increasing straight line. To indicate the period of rest we draw a horizontal line. The final segment should not be as steep as the initial line segment.   A graphical representation of the scenario.    "
+},
+{
+  "id": "quiz7-4",
+  "level": "2",
+  "url": "quiz7.html#quiz7-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "   G #3: The graph below shows the distance from the starting line for one runner in a race. Use the information in the graph to answer the questions that follow.   A graph showing the position of a runner at given times.      At which of the marked points is the runner moving towards the finish line? (Select all that apply)    The vertical axis shows the distance from the starting line, so the runner is moving toward the finish line when the function is increasing, which happens at points A, D, and F.      At which of the marked points is the runner stopped? (Select all that apply)    The runner is stopped when on a horizontal line, which occurs at points C and E.      At which of the marked points is the runner moving the fastest? (Select all that apply)    The runner is moving the fastest when the line is the steepest, which occurs at point F.    "
+},
+{
+  "id": "quiz7-5",
+  "level": "2",
+  "url": "quiz7.html#quiz7-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "   LE #6: A dog gains weight approximately linearly during the first year of its life. The table below gives the weight in pounds of dog at different times in its life.    Age (in weeks)  8  12  16  20  24  28    Weight (in pounds)  9.0  13.5  18.0  24.8  29.3  33.8       Using linear regression, find a linear model that describes the dog’s weight (in pounds), , in terms of its age (in weeks), .     Screenshot of regression result on Desmos.   The regression model for this set is .      Based on your model, how much will the dog weigh at the end of one year (week 52)?    We are given the number of weeks, which is our input value, so we can substitute into .  Therefore a 52 week dog should weigh 64.633 pounds.      During which week does the dog weigh 50 pounds?    In this case, we are given an output value of 50 pounds, we can substitute 50 in for and solve for .   The dog's weight should be 50 pounds in week 40.      What does the slope of your model tell us about the situation? What are the units of the slope?    The slope tells us that the weight of the dog is increasing by 1.272 pounds per week. (UNITS: pounds per week)    "
+},
+{
+  "id": "quiz7-6",
+  "level": "2",
+  "url": "quiz7.html#quiz7-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "   LE #7 Solve the following system of equations by substitution, elimination, or graphing. You must show work to receive credit.       Using elimination: To eliminate we multiply the first equation by 2 and the second equation by -3:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by -2 and the second equation by 4:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of .   "
+},
+{
+  "id": "quiz7-7",
+  "level": "2",
+  "url": "quiz7.html#quiz7-7",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "   LE #7 Solve the following system of equations using a method other than the one use used in the previous question. You must show work to receive credit.       Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of .   "
 },
 {
   "id": "BSO1_PP",
@@ -3229,7 +3337,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Linear Equations #6",
-  "body": " Linear Equations #6      LE #6: Given a data set, I can make a linear regression model on Desmos, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning, and determine what inputs make sense.      In Brazil, the Instituto Nacional de Pesquisas Espaciais (INPE, or National Institute of Space Research) uses Landsat satellite photos to monitor the pace of deforestation. According to their data, the original Amazon rain forest biome in Brazil of 4,100,000 square kilometers was reduced to 3,413,000 square kilometers by 2005, representing a loss of 16.8%. The figures for select years from 1987 to 2005 are shown.    Year  Remaining forest (thousand sq km)    1987  3745    1990  3692    1993  3652    1996  3590    1999  3542    2002  3485    2005  3413       Using linear regression on Desmos, find a model for the remaining rain forest , in thousands of square kilometers, in terms of the number of years since 1987. Round your values in the equation to three decimal places and express your answer in function notation.    Because we are using as our input the number of years since 1987, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of data from table entered into Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of -18.095 tells us that the amount of remaining rainforest is decreasing by 18.095 thousand square kilometers per year.      Based on your model, how much area of rain forest will remain in 2030?    We start by converting the given year to the corresponding input value:  We can then substitute this input into our equation.  Based on the model, in 2030 there will be 2936.436 thousand square kilometers of rainforest remaining.      Based on your model, in what year will there be only 3000 thousand square kilometers of rain forest remaining?    We are given an output value, so we can substitute directly into the equation and solve for our input.   We will use this input to determine the corresponding year, In 2027 there will be only 3000 thousand square kilometers of rain forest remaining.       The table below shows the minimum wage in the US at five-year intervals.    1960  1.00    1965  1.25    1970  1.60    1975  2.10    1980  3.10    1985  3.35    1990  3.80    1995  4.25    2000  5.15       Using linear regression on Desmos, find a model for the US minimum wage , in dollars, in terms of the number of years since 1960. Round your values in the equation to three decimal places. Express your answer in function notation.     A screenshot of the table entered in Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 0.104 tells us that the US minimum wage is increasing by 0.104 dollars per year.      Based on your model, what should the US minimum wage be in 2030?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.  Based on the model, the US minimum wage in 2030 will be $8.04.      Based on your model, in what year will the US minimum wage be $15.    We are given an output value, so we can substitute directly into the equation and solve for our input.     We will use this input to determine the corresponding year, In 2097, the US minimum wage will reach $15 based on this model.       An outdoor snack bar collected the following data showing the number of cups of cocoa, , they sold when the high temperature for the day was degrees Celsius.    Temperature  Cups of cocoa    2  45    4  42    5  42    8  35    10  25    11  25    12  17    15  16    16  15    18  6       Using linear regression on Desmos, find a model for the cups of cocoa sold in terms of the temperature in degrees Celsius. Round your values in the equation to three decimal places. Express your answer in function notation.     A screenshot of the data table entered into Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of tells us that the snack bar sells 2.479 cups of cocoa fewer for every one degree Celsius increase in temperature.      Based on your model, how many cups of cocoa should be sold if the temperature is degrees Celsius?    We are given the input value, so we can substitute directly into our model.  At degrees Celsius, we would expect the snack bar to sell 57 cups of cocoa.      Based on your model, at what temperature would you expect to sell 30 cups of cocoa.    We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We would expect the snack bar to sell 30 cups of cocoa when the temperature is 8.809 degrees Celsius.       The number of manatees killed by watercraft in Florida waters has been increasing since 1975. The table below presents the number of manatee killed by watercraft in Florida waters, , over 5 year intervals.    Year  Manatee Deaths    1975  6    1980  16    1985  33    1990  47    1995  42    2000  78       Using linear regression on Desmos, find a model for the number of manatee deaths, , attributed to watercraft in Florida in terms of the number of years, , since 1975. Round your values in the equation to three decimal places. Express your answer in function notation.    Because we are using as our input the number of years since 1975, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of the data table entered into Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 2.583 tells us that the number of manatees killed by watercraft in Florida waters is increasing by 2.583 deaths per year.      Based on your model, how many manatee are expected to be killed by watercraft in Florida in 2020?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.  Based on the model, in 2020 there will be 121 manatee deaths due to watercraft in Florida waters.      Based on your model, in what year would we expect there to be 100 manatee killed by watercraft in Florida?    We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We use the input to find the corresponding year,   Based on the model, in 2015 there will be 100 manatee deaths due to watercraft in Florida waters.       With Americans' increased use of faxes, pagers, and cell phones, new area codes are being created at a steady rate. The table shows the number of area codes in the US each year. (Source: USA Today, NeuStar, Inc.)    Year  Number of area codes    1997  151    1998  186    1999  204    2000  226    2001  239    2002  262    2003  274       Using linear regression on Desmos, find a model for the number of area codes, , in terms of the number of years since 1995. Round your values in the equation to three decimal places. Express your answer in function notation.    Because we are using as our input the number of years since 1995, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of the data entered in Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 19.857 tells us that the number of area codes is increasing by 19.857 per year.      Based on your model, how many area codes will be needed in 2010?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.    Based on the model, in 2010 there will need to be 419 area codes.      Based on your model, in what year will 500 area codes be needed?    We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We use the input to find the corresponding year,   Based on the model, in 2014 there will be a need for 500 area codes.       The table shows the amount of carbon released into the atmosphere annually from burning fossil fuels, in billions of tons, at 5-year intervals from 1950 to 1995. (Source: www.worldwatch.org)    Year  Carbon emissions (in billons of tons)    1950  1.6    1955  2.0    1960  2.5    1965  3.1    1970  4.0    1975  4.5    1980  5.2    1985  5.3    1990  5.9    1995  6.2       Using linear regression on Desmos, find a model for the amount of carbon emissions, , in billions of tons, in terms of the number of years since 1950. Round your values in the equation to three decimal places. Express your answer in function notation.    Because we are using as our input the number of years since 1950, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of the data entered in Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 0.108 tells us that annual carbon emissions are increasing at a rate of 0.108 billion tons per year.      Based on your model, how much carbon will be released into the atmosphere from burning fossil fuels in 2010?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.    Based on the model, in 2010 there will be 8.098 billion tons of carbon released into the atmosphere from burning fossil fuels.      We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We use the input to find the corresponding year,   Based on the model, in 2028 there will be 10 billion tons of carbon released into the atmosphere from burning fossil fuels.     "
+  "body": " Linear Equations #6      LE #6: Given a data set, I can make a linear regression model on Desmos, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning, and determine what inputs make sense.      In Brazil, the Instituto Nacional de Pesquisas Espaciais (INPE, or National Institute of Space Research) uses Landsat satellite photos to monitor the pace of deforestation. According to their data, the original Amazon rain forest biome in Brazil of 4,100,000 square kilometers was reduced to 3,413,000 square kilometers by 2005, representing a loss of 16.8%. The figures for select years from 1987 to 2005 are shown.    Year  Remaining forest (thousand sq km)    1987  3745    1990  3692    1993  3652    1996  3590    1999  3542    2002  3485    2005  3413       Using linear regression on Desmos, find a model for the remaining rain forest , in thousands of square kilometers, in terms of the number of years since 1987. Round your values in the equation to three decimal places and express your answer in function notation.    Because we are using as our input the number of years since 1987, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of data from table entered into Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of -18.095 tells us that the amount of remaining rainforest is decreasing by 18.095 thousand square kilometers per year.      Based on your model, how much area of rain forest will remain in 2030?    We start by converting the given year to the corresponding input value:  We can then substitute this input into our equation.  Based on the model, in 2030 there will be 2936.436 thousand square kilometers of rainforest remaining.      Based on your model, in what year will there be only 3000 thousand square kilometers of rain forest remaining?    We are given an output value, so we can substitute directly into the equation and solve for our input.   We will use this input to determine the corresponding year, In 2027 there will be only 3000 thousand square kilometers of rain forest remaining.       The table below shows the minimum wage in the US at five-year intervals.    1960  1.00    1965  1.25    1970  1.60    1975  2.10    1980  3.10    1985  3.35    1990  3.80    1995  4.25    2000  5.15       Using linear regression on Desmos, find a model for the US minimum wage , in dollars, in terms of the number of years since 1960. Round your values in the equation to three decimal places. Express your answer in function notation.     A screenshot of the table entered in Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 0.104 tells us that the US minimum wage is increasing by 0.104 dollars per year.      Based on your model, what should the US minimum wage be in 2030?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.  Based on the model, the US minimum wage in 2030 will be $8.04.      Based on your model, in what year will the US minimum wage be $15.    We are given an output value, so we can substitute directly into the equation and solve for our input.     We will use this input to determine the corresponding year, In 2097, the US minimum wage will reach $15 based on this model.       An outdoor snack bar collected the following data showing the number of cups of cocoa, , they sold when the high temperature for the day was degrees Celsius.    Temperature  Cups of cocoa    2  45    4  42    5  42    8  35    10  25    11  25    12  17    15  16    16  15    18  6       Using linear regression on Desmos, find a model for the cups of cocoa sold in terms of the temperature in degrees Celsius. Round your values in the equation to three decimal places. Express your answer in function notation.     A screenshot of the data table entered into Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of tells us that the snack bar sells 2.479 cups of cocoa fewer for every one degree Celsius increase in temperature.      Based on your model, how many cups of cocoa should be sold if the temperature is degrees Celsius?    We are given the input value, so we can substitute directly into our model.  At degrees Celsius, we would expect the snack bar to sell 57 cups of cocoa.      Based on your model, at what temperature would you expect to sell 30 cups of cocoa.    We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We would expect the snack bar to sell 30 cups of cocoa when the temperature is 8.809 degrees Celsius.       The number of manatees killed by watercraft in Florida waters has been increasing since 1975. The table below presents the number of manatee killed by watercraft in Florida waters, , over 5 year intervals.    Year  Manatee Deaths    1975  6    1980  16    1985  33    1990  47    1995  42    2000  78       Using linear regression on Desmos, find a model for the number of manatee deaths, , attributed to watercraft in Florida in terms of the number of years, , since 1975. Round your values in the equation to three decimal places. Express your answer in function notation.    Because we are using as our input the number of years since 1975, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of the data table entered into Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 2.583 tells us that the number of manatees killed by watercraft in Florida waters is increasing by 2.583 deaths per year.      Based on your model, how many manatee are expected to be killed by watercraft in Florida in 2020?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.  Based on the model, in 2020 there will be 121 manatee deaths due to watercraft in Florida waters.      Based on your model, in what year would we expect there to be 100 manatee killed by watercraft in Florida?    We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We use the input to find the corresponding year,   Based on the model, in 2015 there will be 100 manatee deaths due to watercraft in Florida waters.       With Americans' increased use of faxes, pagers, and cell phones, new area codes are being created at a steady rate. The table shows the number of area codes in the US each year. (Source: USA Today, NeuStar, Inc.)    Year  Number of area codes    1997  151    1998  186    1999  204    2000  226    2001  239    2002  262    2003  274       Using linear regression on Desmos, find a model for the number of area codes, , in terms of the number of years since 1995. Round your values in the equation to three decimal places. Express your answer in function notation.    Because we are using as our input the number of years since 1995, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of the data entered in Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 19.857 tells us that the number of area codes is increasing by 19.857 per year.      Based on your model, how many area codes will be needed in 2010?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.    Based on the model, in 2010 there will need to be 419 area codes.      Based on your model, in what year will 500 area codes be needed?    We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We use the input to find the corresponding year,   Based on the model, in 2014 there will be a need for 500 area codes.       The table shows the amount of carbon released into the atmosphere annually from burning fossil fuels, in billions of tons, at 5-year intervals from 1950 to 1995. (Source: www.worldwatch.org)    Year  Carbon emissions (in billons of tons)    1950  1.6    1955  2.0    1960  2.5    1965  3.1    1970  4.0    1975  4.5    1980  5.2    1985  5.3    1990  5.9    1995  6.2       Using linear regression on Desmos, find a model for the amount of carbon emissions, , in billions of tons, in terms of the number of years since 1950. Round your values in the equation to three decimal places. Express your answer in function notation.    Because we are using as our input the number of years since 1950, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of the data entered in Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 0.108 tells us that annual carbon emissions are increasing at a rate of 0.108 billion tons per year.      Based on your model, how much carbon will be released into the atmosphere from burning fossil fuels in 2010?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.    Based on the model, in 2010 there will be 8.098 billion tons of carbon released into the atmosphere from burning fossil fuels.      Based on your model, in what year will there be 10 billion tons of carbon released into the atmosphere from burning fossil fuels.    We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We use the input to find the corresponding year,   Based on the model, in 2028 there will be 10 billion tons of carbon released into the atmosphere from burning fossil fuels.     "
 },
 {
   "id": "LE6_PP-2",
@@ -3292,7 +3400,61 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "6",
   "title": "",
-  "body": "  The table shows the amount of carbon released into the atmosphere annually from burning fossil fuels, in billions of tons, at 5-year intervals from 1950 to 1995. (Source: www.worldwatch.org)    Year  Carbon emissions (in billons of tons)    1950  1.6    1955  2.0    1960  2.5    1965  3.1    1970  4.0    1975  4.5    1980  5.2    1985  5.3    1990  5.9    1995  6.2       Using linear regression on Desmos, find a model for the amount of carbon emissions, , in billions of tons, in terms of the number of years since 1950. Round your values in the equation to three decimal places. Express your answer in function notation.    Because we are using as our input the number of years since 1950, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of the data entered in Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 0.108 tells us that annual carbon emissions are increasing at a rate of 0.108 billion tons per year.      Based on your model, how much carbon will be released into the atmosphere from burning fossil fuels in 2010?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.    Based on the model, in 2010 there will be 8.098 billion tons of carbon released into the atmosphere from burning fossil fuels.      We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We use the input to find the corresponding year,   Based on the model, in 2028 there will be 10 billion tons of carbon released into the atmosphere from burning fossil fuels.    "
+  "body": "  The table shows the amount of carbon released into the atmosphere annually from burning fossil fuels, in billions of tons, at 5-year intervals from 1950 to 1995. (Source: www.worldwatch.org)    Year  Carbon emissions (in billons of tons)    1950  1.6    1955  2.0    1960  2.5    1965  3.1    1970  4.0    1975  4.5    1980  5.2    1985  5.3    1990  5.9    1995  6.2       Using linear regression on Desmos, find a model for the amount of carbon emissions, , in billions of tons, in terms of the number of years since 1950. Round your values in the equation to three decimal places. Express your answer in function notation.    Because we are using as our input the number of years since 1950, we need to adjust the year data given. We can then enter this into Desmos and choose the linear regression model.   Screenshot of the data entered in Desmos.   If we round the slope and intercept values to three decimal places and express our answer in function notation, we have the linear model,       What does the slope of your line represent in terms of the data. Be sure to use appropriate units in your answer.    The slope of 0.108 tells us that annual carbon emissions are increasing at a rate of 0.108 billion tons per year.      Based on your model, how much carbon will be released into the atmosphere from burning fossil fuels in 2010?    We start by converting the given year to the corresponding input value:    We can then substitute this input into our equation.    Based on the model, in 2010 there will be 8.098 billion tons of carbon released into the atmosphere from burning fossil fuels.      Based on your model, in what year will there be 10 billion tons of carbon released into the atmosphere from burning fossil fuels.    We are given the output value, so we can substitute directly into our model, and then solve for the input value.   We use the input to find the corresponding year,   Based on the model, in 2028 there will be 10 billion tons of carbon released into the atmosphere from burning fossil fuels.    "
+},
+{
+  "id": "LE7_PP",
+  "level": "1",
+  "url": "LE7_PP.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Linear Equations #7",
+  "body": " Linear Equations #7      LE #7: Given a system of linear equations, or a word situation, or data sets I can create a system of equations as applicable and solve the system.      Solve the following system of equations:       Using elimination: To eliminate we multiply the first equation by 4 and the second equation by -3:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by 2 and the second equation by 1:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of    Using substitution: We will solve for in the first equation:   We substitute the expression for into the other equation and solve for :     We substitute this value for back into the original equation to find :  Pulling the and values together, give us a solution of    Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of       Solve the following system of equations:       Using elimination: To eliminate we multiply the first equation by -2 and the second equation by 1:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by 3 and the second equation by 1:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of    Using substitution: We will solve for in the first equation:   We substitute the expression for into the other equation and solve for :     We substitute this value for back into the original equation to find :  Pulling the and values together, give us a solution of    Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of       Solve the following system of equations:       Using elimination: We will rewrite the second equation, with variables on one side and constants on the other: As the coefficients of are already opposite, we can add the equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by -1 and the second equation by 3:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of    Using substitution: We notice the second equation is already solved for . We substitute the expression for into the other equation and solve for :     We substitute this value for back into the original equation to find :  Pulling the and values together, give us a solution of    Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of       Solve the following system of equations:       Using elimination: To eliminate we multiply the first equation by -2 and the second equation by 3:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by -4 and the second equation by 5:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of    Using substitution: We will solve for in the second equation:   We substitute the expression for into the other equation and solve for :   We substitute this value for back into the original equation to find :  Pulling the and values together, give us a solution of    Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of     "
+},
+{
+  "id": "LE7_PP-2",
+  "level": "2",
+  "url": "LE7_PP.html#LE7_PP-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "    LE #7: Given a system of linear equations, or a word situation, or data sets I can create a system of equations as applicable and solve the system.   "
+},
+{
+  "id": "LE7_PP-3",
+  "level": "2",
+  "url": "LE7_PP.html#LE7_PP-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Solve the following system of equations:       Using elimination: To eliminate we multiply the first equation by 4 and the second equation by -3:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by 2 and the second equation by 1:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of    Using substitution: We will solve for in the first equation:   We substitute the expression for into the other equation and solve for :     We substitute this value for back into the original equation to find :  Pulling the and values together, give us a solution of    Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of    "
+},
+{
+  "id": "LE7_PP-4",
+  "level": "2",
+  "url": "LE7_PP.html#LE7_PP-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Solve the following system of equations:       Using elimination: To eliminate we multiply the first equation by -2 and the second equation by 1:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by 3 and the second equation by 1:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of    Using substitution: We will solve for in the first equation:   We substitute the expression for into the other equation and solve for :     We substitute this value for back into the original equation to find :  Pulling the and values together, give us a solution of    Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of    "
+},
+{
+  "id": "LE7_PP-5",
+  "level": "2",
+  "url": "LE7_PP.html#LE7_PP-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Solve the following system of equations:       Using elimination: We will rewrite the second equation, with variables on one side and constants on the other: As the coefficients of are already opposite, we can add the equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by -1 and the second equation by 3:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of    Using substitution: We notice the second equation is already solved for . We substitute the expression for into the other equation and solve for :     We substitute this value for back into the original equation to find :  Pulling the and values together, give us a solution of    Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of    "
+},
+{
+  "id": "LE7_PP-6",
+  "level": "2",
+  "url": "LE7_PP.html#LE7_PP-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Solve the following system of equations:       Using elimination: To eliminate we multiply the first equation by -2 and the second equation by 3:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by -4 and the second equation by 5:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of    Using substitution: We will solve for in the second equation:   We substitute the expression for into the other equation and solve for :   We substitute this value for back into the original equation to find :  Pulling the and values together, give us a solution of    Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of    "
 },
 {
   "id": "CH-Course-2",

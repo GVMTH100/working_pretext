@@ -1,0 +1,11 @@
+openDate          = 01/01/2027 at 12:00am
+dueDate           = 12/31/2027 at 10:00pm
+answerDate        = 12/31/2027 at 10:00pm
+paperHeaderFile   = MTH_108_Algebra__Stretch_I/header/Trying_new_things.pg
+screenHeaderFile  = MTH_108_Algebra__Stretch_I/header/Trying_new_things.pg
+description       = Trying new things
+problemListV2
+problem_start
+source_file = MTH_108_Algebra__Stretch_I/Quizzes/Trying_new_things/1.pg
+problem_id = 1
+problem_end
