@@ -2494,6 +2494,78 @@ var ptx_lunr_docs = [
   "body": "   LE #7 Solve the following system of equations using a method other than the one use used in the previous question. You must show work to receive credit.       Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of .   "
 },
 {
+  "id": "quiz8",
+  "level": "1",
+  "url": "quiz8.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz 8",
+  "body": " Quiz 8      LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.     LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.    LE #4: Given a linear word situation, I can make an equation, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning, and determine what inputs make sense.    LE #6: Given a data set, I can make a linear regression model on Desmos, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning.    LE #7: Given a system of linear equations, or a word situation, or data sets I can create a system of equations as applicable and solve the system.       LE #2: Determine whether the given relationships are linear. If a relationship is linear, find an equation to describe the relationship.        x  y    0  3    2  6    4  12    6  24    8  48      x  y    0  3    5  19    10  35    15  51    20  67       For the table on the left:  The rate of change is not constant therefore this is not linear. Notice the x-values each increase by 2, but the y-values increase first by 3 and then by 6.  For the table on the right:  The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:  For the table on the right:  The rate of change is not constant therefore this is not linear.        Graph of an exponential curve    Line through (-4,0) and (0,-2)      Graph on the left:  The graph is not a straight line and therefore not linear.  Graph on the right:  The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Knowing the y-intercept is can now write the equation of the line:         LE #3: The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-1,-1) and (4,1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .                LE #4: A 500-gallon water tank is being drained at a rate of 24 gallons per minute. The tank is initially full.     Find an equation to represent the volume of water in the tank (V), in gallons, in terms of the time (t), in minutes, that the tank has been draining.    In this case our output is the volume (in gallons) and our input is time (in minutes) which means our slope represents the rate of change in volume per unit of time (gallons per minute) which is given in the problem. We, therefore, know our slope is -24. Notice it is negative because the volume of water is decreasing over time. The y-intercept is also given as we are told the tank is initially full corresponding to the point . This gives us an equation of       How much time will it take for the tank to hold 350 gallons?    We are given a volume (ouput value) for this model and can substitute the value for .   At 6.25 minutes the tank holds 350 gallons of water.      How much water does the tank hold after 8 minutes?    We have an input of 8, which we substitute into the equation.  At 8 minutes there are 308 gallons of water in the tank.      Determine an appropriate domain and range for the model.    The size of the tank restricts our outputs to values between 0 and 500. We can use this to determine the time it takes to empty the tank.   Therefore our domain is and our range is .        LE #6: The financial expenditures reported by the National Park System are presented in the table.    Year  1990  1995  2000  2005  2008  2009    Expenditures (in millions of dollars  986  1445  1833  2451  2614  2888       Use the information presented in the table to write a linear model that describes the expenditures (in millions of dollars), , reported in terms of the number of years, , since 1990.    We start by adjusting our input values to be the years since 1990 and then use Regression on Desmos.   Screenshot of regression result on Desmos.   The regression model for this set is .      Based on your model, when will expenditures by the NPS reach 5 billion dollars?    We are given the expenditure (an output) in billions, but we defined our function in terms of millions of dollars. We adjust 5 billion to the equivalent 5000 million and we can substitute into .   Our input is years since 1990, so we have that expenditures reach 5 billion in 2032 (1990+42).      Based on your model, how much will be spent by the park service in 2015?    In this case, we are given a year and can use that to find an input value of 25 (2015-1990.) We can substitute this in for and solve for .  In 2015, we expect expenditures to be 3378.83 million dollars.      What does the slope of your model tell us about the situation? What are the units of the slope?    The slope tells us that expenditures are increasing by 99.99 million dollars per year. (UNITS: dollars per year)        LE #7: Solve the following system of equations by substitution, elimination, or graphing. You must show work to receive credit.       Using elimination: To eliminate we multiply the first equation by 2 and the second equation by -3:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by -2 and the second equation by 4:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of .       LE #7 Solve the following system of equations using a method other than the one use used in the previous question. You must show work to receive credit.       Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of .    "
+},
+{
+  "id": "quiz8-2",
+  "level": "2",
+  "url": "quiz8.html#quiz8-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "    LE #2: I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation or application. I can translate between different representations.     LE #3: Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept, evaluate , find given and make the equation of the line.    LE #4: Given a linear word situation, I can make an equation, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning, and determine what inputs make sense.    LE #6: Given a data set, I can make a linear regression model on Desmos, identify and explain the meaning of slope in the context, identify and explain the -intercept in the context, find and explain its meaning, find given and explain its meaning.    LE #7: Given a system of linear equations, or a word situation, or data sets I can create a system of equations as applicable and solve the system.   "
+},
+{
+  "id": "quiz8-3",
+  "level": "2",
+  "url": "quiz8.html#quiz8-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "   LE #2: Determine whether the given relationships are linear. If a relationship is linear, find an equation to describe the relationship.        x  y    0  3    2  6    4  12    6  24    8  48      x  y    0  3    5  19    10  35    15  51    20  67       For the table on the left:  The rate of change is not constant therefore this is not linear. Notice the x-values each increase by 2, but the y-values increase first by 3 and then by 6.  For the table on the right:  The rate of change is constant, therefore the relationship is linear. The slope is: The -intercept is given in the table . The equation of the line is:  For the table on the right:  The rate of change is not constant therefore this is not linear.        Graph of an exponential curve    Line through (-4,0) and (0,-2)      Graph on the left:  The graph is not a straight line and therefore not linear.  Graph on the right:  The relationship is linear because the graph is a straight line. We start by choosing two points from the graph that appear on the line. We will use and . Now we find the slope: Knowing the y-intercept is can now write the equation of the line:     "
+},
+{
+  "id": "quiz8-4",
+  "level": "2",
+  "url": "quiz8.html#quiz8-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "   LE #3: The graph of a linear function is given below. Use this information to answer the following questions.   A line through (-1,-1) and (4,1)      Determine the equation of the line.    We find two points the line passes through and and use these to find slope. Using the points we can express our answer in point-slope form as:       Determine the exact value of the -intercept for this function.    To find the -intercept we set and solve for .    The x-intercept is .      Determine the exact value of the -intercept for this function.    To find the -intercept we will substitute 0 in for and evaluate.  The -intercept is       Evaluate .            Find a value of such that .            "
+},
+{
+  "id": "quiz8-5",
+  "level": "2",
+  "url": "quiz8.html#quiz8-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "   LE #4: A 500-gallon water tank is being drained at a rate of 24 gallons per minute. The tank is initially full.     Find an equation to represent the volume of water in the tank (V), in gallons, in terms of the time (t), in minutes, that the tank has been draining.    In this case our output is the volume (in gallons) and our input is time (in minutes) which means our slope represents the rate of change in volume per unit of time (gallons per minute) which is given in the problem. We, therefore, know our slope is -24. Notice it is negative because the volume of water is decreasing over time. The y-intercept is also given as we are told the tank is initially full corresponding to the point . This gives us an equation of       How much time will it take for the tank to hold 350 gallons?    We are given a volume (ouput value) for this model and can substitute the value for .   At 6.25 minutes the tank holds 350 gallons of water.      How much water does the tank hold after 8 minutes?    We have an input of 8, which we substitute into the equation.  At 8 minutes there are 308 gallons of water in the tank.      Determine an appropriate domain and range for the model.    The size of the tank restricts our outputs to values between 0 and 500. We can use this to determine the time it takes to empty the tank.   Therefore our domain is and our range is .    "
+},
+{
+  "id": "quiz8-6",
+  "level": "2",
+  "url": "quiz8.html#quiz8-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "   LE #6: The financial expenditures reported by the National Park System are presented in the table.    Year  1990  1995  2000  2005  2008  2009    Expenditures (in millions of dollars  986  1445  1833  2451  2614  2888       Use the information presented in the table to write a linear model that describes the expenditures (in millions of dollars), , reported in terms of the number of years, , since 1990.    We start by adjusting our input values to be the years since 1990 and then use Regression on Desmos.   Screenshot of regression result on Desmos.   The regression model for this set is .      Based on your model, when will expenditures by the NPS reach 5 billion dollars?    We are given the expenditure (an output) in billions, but we defined our function in terms of millions of dollars. We adjust 5 billion to the equivalent 5000 million and we can substitute into .   Our input is years since 1990, so we have that expenditures reach 5 billion in 2032 (1990+42).      Based on your model, how much will be spent by the park service in 2015?    In this case, we are given a year and can use that to find an input value of 25 (2015-1990.) We can substitute this in for and solve for .  In 2015, we expect expenditures to be 3378.83 million dollars.      What does the slope of your model tell us about the situation? What are the units of the slope?    The slope tells us that expenditures are increasing by 99.99 million dollars per year. (UNITS: dollars per year)    "
+},
+{
+  "id": "quiz8-7",
+  "level": "2",
+  "url": "quiz8.html#quiz8-7",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "   LE #7: Solve the following system of equations by substitution, elimination, or graphing. You must show work to receive credit.       Using elimination: To eliminate we multiply the first equation by 2 and the second equation by -3:  We add the resulting equations to get an equation in terms of :   Finally, we solve for :  To eliminate we multiply the first equation by -2 and the second equation by 4:  We add the resulting equations to get an equation in terms of :   Finally we solve for :  Pulling the and values together, give us a solution of .   "
+},
+{
+  "id": "quiz8-8",
+  "level": "2",
+  "url": "quiz8.html#quiz8-8",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "   LE #7 Solve the following system of equations using a method other than the one use used in the previous question. You must show work to receive credit.       Graphically: We graph both equations and find the point of intersection:   Graph of the two lines with the intersection labeled.   The point of intersection gives us our solution of .   "
+},
+{
   "id": "BSO1_PP",
   "level": "1",
   "url": "BSO1_PP.html",
