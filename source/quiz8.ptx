@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="quiz8" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Quiz 8</title>
+  
+  <objectives>
+    <ul>
+        <li>
+            <p>
+               <alert>LE #2:</alert> I can recognize and identify key characteristics of a linear pattern represented in a table, graph, equation
+or application. I can translate between different representations.  
+            </p>
+        </li>
+         <li>    <p>
+                    <alert>LE #3:</alert> Given a linear graph, I can identify the slope, the vertical intercept, horizontal intercept,
+evaluate <m>f(a)</m>, find <m>x</m> given <m>f(a)</m> and make the equation of the line.  
+                </p></li>
+                 <li>    <p>
+                    <alert>LE #4:</alert> Given a linear word situation, I can make an equation, identify and explain the meaning of slope in the
+context, identify and explain the <m>y</m>-intercept in the context, find <m>f(a)</m> and explain its meaning, find <m>x</m>
+given <m>f(a)</m> and explain its meaning, and determine what inputs make sense.
+                </p></li>
+                 <li>    <p>
+                    <alert>LE #6:</alert> Given a data set, I can make a linear regression model on Desmos, identify and explain the meaning of
+slope in the context, identify and explain the <m>y</m>-intercept in the context, find <m>f(a)</m> and explain its meaning,
+find <m>x</m> given <m>f(a)</m> and explain its meaning.     
+                </p></li>
+                <li>    <p>
+                    <alert>LE #7:</alert> Given a system of linear equations, or a word situation, or data sets I can create a system of equations as
+applicable and solve the system.  
+                </p></li>
+    </ul>
+  </objectives>
+
+
+  
+    <exercise>
+        <introduction>
+            <p>
+                <alert>LE #2:</alert> Determine whether the given relationships are linear.  If a relationship is linear, find an equation to describe the relationship.  
+            </p>
+        </introduction>
+        <task workspace="1in">
+            <statement>
+                <sidebyside widths="20% 20%">
+                    
+                <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                    <row>
+                        <cell>x</cell>
+                        <cell>y</cell>
+                    </row>
+                    <row>
+                        <cell>0</cell>
+                        <cell>3</cell>
+                    </row>
+                    <row>
+                        <cell>2</cell>
+                        <cell>6</cell>
+                    </row>
+                    <row>
+                        <cell>4</cell>
+                        <cell>12</cell>
+                    </row>
+                    <row>
+                        <cell>6</cell>
+                        <cell>24</cell>
+                    </row>
+                    <row>
+                        <cell>8</cell>
+                        <cell>48</cell>
+                    </row>
+                </tabular >
+               
+                <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+                 <row>
+                        <cell>x</cell>
+                        <cell>y</cell>
+                    </row>
+                    <row>
+                    <cell>0</cell>
+                    <cell>3</cell>
+                </row>
+                <row>
+                    <cell>5</cell>
+                    <cell>19</cell>
+                </row>
+                <row>
+                    <cell>10</cell>
+                    <cell>35</cell>
+                </row>
+                <row>
+                    <cell>15</cell>
+                    <cell>51</cell>
+                </row>
+                <row>
+                    <cell>20</cell>
+                    <cell>67</cell>
+                </row>
+               </tabular>
+                </sidebyside>
+            </statement>
+            <solution>
+                <p>
+                    For the table on the left:
+                </p>
+                 <p>
+                   The rate of change is not constant therefore this is not linear. Notice the x-values each increase by 2, but the 
+                   y-values increase first by 3 and then by 6.  
+                </p>
+                <p>
+                   For the table on the right:
+                </p>
+                <p>
+               The rate of change is constant, therefore the relationship is linear. The slope is:
+                    <md>
+                        m=\frac{19-3}{5-0}=\frac{16}{5}
+                    </md>
+                    The <m>y</m>-intercept is given in the table <m>(0,3)</m>. The equation of the line is:
+                    <md>
+                        y=\frac{16}{5}x+3
+                    </md>
+                </p><p>
+                   For the table on the right:
+                </p>
+                <p>
+                   The rate of change is not constant therefore this is not linear.
+                </p>
+            </solution>
+        </task>
+        
+            
+        <task>
+            
+            <statement>
+                <sidebyside widths="35% 35%">
+                    
+                                <image source="Q8A.png" >
+                    <shortdescription>Graph of an exponential curve</shortdescription>
+                </image>
+                <image source="Q8B.png" >
+                    <shortdescription>Line through (-4,0) and (0,-2)</shortdescription>
+                </image>
+                </sidebyside>
+            </statement>
+            <solution>
+                <p>
+                    Graph on the left:
+                </p>
+                <p>
+                    
+                    The graph is not a straight line and therefore not linear. 
+                
+                </p>
+                <p>
+                    Graph on the right:
+                </p>
+                <p>
+                    The relationship is linear because the graph is a straight line. We start by choosing two points from the 
+                    graph that appear on the line.  We will use <m>(-4,0)</m> and <m>(0,-2)</m>. Now we find the slope:
+                    <md>
+                        m=\frac{0-(-2)}{-4-0}=-\frac{1}{2}
+                    </md>
+                    Knowing the y-intercept is <m>(0,-2)</m> can now write the equation of the line:
+                    <md>
+                        y=-\frac{1}{2}x-2
+                    </md>
+                    
+                </p>
+            </solution>
+        </task>
+    </exercise>
+
+    <exercise>
+        <introduction>
+            <p>
+              <alert>LE #3: </alert> The graph of a linear function is given below.  Use this information to answer the following questions.
+            </p>
+            <image source="quiz6D.png" width="50%">
+                <shortdescription>A line through (-1,-1) and (4,1)</shortdescription>
+            </image>
+        </introduction>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Determine the equation of the line.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                   We find two points the line passes through <m>(-1,-1)</m> and <m>(4,1)</m> and use these to find slope.
+                   <md>
+                    m=\frac{1-(-1)}{4-(-1)}=\frac{2}{5}
+                   </md>
+                   Using the points <m>(4,1)</m> we can express our answer in point-slope form as:
+                   <md>
+                    f(x)=\frac{2}{5}(x-4)+1
+                   </md>
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                   Determine the exact value of the <m>x</m>-intercept for this function.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    To find the <m>x</m>-intercept we set <m>f(x)=0</m> and solve for <m>x</m>.
+                    <md>
+                        0=\frac{2}{5}(x-4)+1
+                    </md>
+                    <md>
+                        -1=\frac{2}{5}(x-4)
+                    </md>
+                    <md>
+                        -\frac{5}{2}=x-4
+                    </md>
+                    <md>
+                        \frac{3}{2}=x
+                    </md>
+                The x-intercept is <m>(\frac{3}{2},0)</m>.
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Determine the exact value of the <m>y</m>-intercept for this function.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    To find the <m>y</m>-intercept we will substitute 0 in for <m>x</m> and evaluate.
+                    <md>
+                        f(0)=\frac{2}{5}(0-4)+1
+                    </md>
+                    <md>
+                        f(0)=-\frac{3}{5}
+                    </md>
+                 The <m>y</m>-intercept is <m>(0,-\frac{3}{5})</m>
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    Evaluate <m>f(5)</m>.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    <md> f(5)=\frac{2}{5}(5-4)+1</md>
+                    <md> f(5)=\frac{7}{5} </md>
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Find a value of <m>x</m> such that <m>f(x)=2</m>.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    <md>
+                        2= \frac{2}{5}(x-4)+1
+                    </md>
+                    <md> 1=\frac{2}{5}(x-4) </md>
+                    <md> \frac{5}{2}=x-4</md>
+                    <md>\frac{13}{2}=x</md>
+                </p>
+            </solution>
+        </task>
+    </exercise>
+
+    <exercise>
+        <introduction>
+            <p>
+              <alert>LE #4: </alert> A 500-gallon water tank is being drained at a rate of 24 gallons per minute. 
+              The tank is initially full.
+            </p>
+        </introduction>
+        <task workspace="1in">
+            <statement>
+                <p>
+                   Find an equation to represent the volume of water in the tank (V), in gallons, in terms of
+the time (t), in minutes, that the tank has been draining.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    In this case our output is the volume (in gallons) and our input is time (in minutes) which means our slope represents the
+                    rate of change in volume per unit of time (gallons per minute) which is given in the problem.  We, therefore, know our slope is -24.
+                    Notice it is negative because the volume of water is decreasing over time.
+                    The y-intercept is also given as we are told the tank is initially full corresponding to the point <m>(0,500)</m>.
+                    This gives us an equation of <m>V=-24t+500</m>
+                </p>
+            </solution>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+               How much time will it take for the tank to hold 350 gallons?
+               </p>
+            </statement>
+            <solution>
+                <p>
+                    We are given a volume (ouput value) for this model and can substitute the value for <m>V</m>.
+                    <md>350=-24t+500</md>
+                    <md>-150=-24t</md>
+                    <md>6.25=t</md>
+                    At 6.25 minutes the tank holds 350 gallons of water.
+                </p>
+            </solution>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    How much water does the tank hold after 8 minutes?
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    We have an input of 8, which we substitute into the equation.
+                    <md>V=-24(8)+500</md>
+                    <md>V=308</md>
+                    
+                    At 8 minutes there are 308 gallons of water in the tank.
+                </p>
+            </solution>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                   Determine an appropriate domain and range for the model.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    The size of the tank restricts our outputs to values between 0 and 500.  We can use this to determine the time it takes to empty the tank.
+                    <md>0=-24t+500</md>
+                    <md>-500=-24t</md>
+                    <md>20.83=t</md>
+                    Therefore our domain is <m>[0,20.83]</m> and our range is <m>[0,500]</m>.
+                </p>
+            </solution>
+        </task>
+        
+    </exercise>
+
+    
+
+<exercise>
+    <introduction>
+        <p>
+            <alert>LE #6:</alert> The financial expenditures reported by the National Park System are presented in the table.
+        </p>
+        <tabular left="minor" right="minor" bottom="minor" top="minor" halign="center">
+            <row>
+                <cell>Year</cell>
+                <cell>1990</cell>
+                <cell>1995</cell>
+                <cell>2000</cell>
+                <cell>2005</cell>
+                <cell>2008</cell>
+                <cell>2009</cell>
+            </row>
+            <row>
+                <cell><line>Expenditures</line><line>(in millions of dollars</line></cell>
+                <cell>986</cell>
+                <cell>1445</cell>
+                <cell>1833</cell>
+                <cell>2451</cell>
+                <cell>2614</cell>
+                <cell>2888</cell>
+            </row>
+        </tabular>
+    </introduction>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+            Use the information presented in the table to write a linear model that describes the expenditures (in millions of dollars), <m>E</m>, reported in terms of the number of years, <m>t</m>, since 1990.  
+            </p>
+        </statement>
+        <solution>
+            <p>
+                We start by adjusting our input values to be the years since 1990 and then use Regression on Desmos.
+            </p>
+            <image source="Q8D.png">
+                <shortdescription>Screenshot of regression result on Desmos.</shortdescription>
+            </image>
+            <p>
+              The regression model for this set is <m>E=96.99t+953.08</m>.  
+            </p>
+        </solution>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+              Based on your model, when will expenditures by the NPS reach 5 billion dollars?    
+            </p>
+        </statement>
+        <solution>
+            <p>
+                We are given the expenditure (an output) in billions, but we defined our function in terms of millions of dollars.
+                We adjust 5 billion to the equivalent 5000 million and we can substitute into <m>E</m>.
+                <md>
+                    5000=96.99t+953.08
+                </md>
+                <md>
+                    4046.92=96.99t
+                </md>
+                <md>
+                    41.73=t
+                </md>
+                
+                Our input is years since 1990, so we have that expenditures reach 5 billion in 2032 (1990+42).
+                
+            </p>
+        </solution>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+            Based on your model, how much will be spent by the park service in 2015?
+            </p>
+        </statement>
+        <solution>
+            <p>
+                In this case, we are given a year and can use that to find an input value of 25 (2015-1990.) We can substitute this in for <m>t</m> and solve for <m>A</m>.
+                <md>E=96.99(25)+954.08</md>
+                <md>E=3378.83</md>
+                In 2015, we expect expenditures to be 3378.83 million dollars.
+            </p>
+        </solution>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+            What does the slope of your model tell us about the situation?  What are the units of the slope?  
+            </p>
+        </statement>
+        <solution>
+            <p>
+                The slope tells us that expenditures are increasing by 99.99 million dollars per year.  (UNITS: dollars per year)
+            </p>
+        </solution>
+    </task>
+</exercise>
+
+<exercise workspace="2.5in">
+    <statement>
+        <p>
+            <alert>LE #7: </alert> Solve the following system of equations by substitution, elimination, or graphing.  You must show work to receive credit.
+            <md>
+                10x+5y=-5
+            </md>
+            <md>
+                8x-6y=30
+            </md>
+            
+        </p>
+    </statement>
+    <solution>
+        <p>
+            <alert>Using elimination: </alert>
+                To eliminate <m>x</m> we multiply the first equation by 2 and the second equation by -3:
+                <md>(2):\qquad 3x+4y=-2</md>
+                <md>(-3):\qquad 2x+2y=-3</md>
+                We add the resulting equations to get an equation in terms of <m>y</m>:
+                <md>6x+8y=-4</md>
+                <md>\underline{-6x-6y=9}</md>
+                <md>2y=5</md>
+                Finally, we solve for <m>y</m>:
+                <md>\frac{2y}{2}=\frac{5}{2}</md>
+                <md>y=2.5</md>
+                To eliminate <m>y</m> we multiply the first equation by -2 and the second equation by 4:
+                <md>(-2):\qquad 3x+4y=-2</md>
+                <md>(4):\qquad 2x+2y=-3</md>
+                We add the resulting equations to get an equation in terms of <m>x</m>:
+                <md>-6x-8y=4</md>
+                <md>\underline{8x+8y=-12}</md>
+                <md>2x=-8</md>
+                Finally we solve for <m>x</m>:
+                <md>\frac{2x}{2}=\frac{-8}{2}</md>
+                <md>x=-4</md>
+                Pulling the <m>x</m> and <m>y</m> values together, give us a solution of <m>(-4,2.5)</m>.
+        </p>
+    </solution>
+</exercise>
+
+<exercise workspace="2.5in">
+    <statement>
+        <p>
+            <alert>LE #7 </alert>Solve the following system of equations using a method other than the one use used in the previous question.  You must show work to receive credit.
+            <md>
+                3x+4y=-2
+            </md>
+            <md>
+                2x+2y=-3
+            </md>
+            
+        </p>
+    </statement>
+    <solution>
+       <p>
+                <alert>Graphically: </alert>
+                We graph both equations and find the point of intersection:
+            </p>
+            <image source="Q7A4.png">
+                <shortdescription>Graph of the two lines with the intersection labeled.</shortdescription>
+            </image>
+            <p>
+                The point of intersection gives us our solution of <m>(-4,2.5)</m>.
+            </p>
+    </solution>
+</exercise>
+ 
+
+</worksheet>

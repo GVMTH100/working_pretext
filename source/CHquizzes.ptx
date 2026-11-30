@@ -15,5 +15,6 @@
   <xi:include href="quiz5.ptx" />
     <xi:include href="quiz6.ptx" />
     <xi:include href="quiz7.ptx" />
+    <xi:include href="quiz8.ptx" />
 
 </chapter>
